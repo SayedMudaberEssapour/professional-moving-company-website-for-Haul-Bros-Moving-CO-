@@ -1,0 +1,878 @@
+[
+  {
+    "url": "https://www.haulbrosmoving.com/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Aldie/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Alexandria/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Annandale/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Arlington/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Ashburn/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Beleaton/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Bethesda/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Bowie/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Brambleton/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Broadlands/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Burke/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Cascades/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Centreville/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Chantilly/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Clifton/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Countryside/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Culpeper/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Dale_City/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Dumfries_VA/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Dunn_Loring/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Fairfax/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Fairfax_Station/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Fallschurch/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Fort_Hunt/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Franconia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Fredericksburg/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Gainesville/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Gaithersburg/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Germantown/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/GreatFalls/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Hamilton/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Haymarket/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Herndon/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Hillsboro/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Huntington/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Kingstowne/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Lake_ridge/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Lansdowne/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Leesburg/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Lorton/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Lovettsville/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Manassas/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/McLean/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Merrifield/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Middleburg/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Mount_Vernon/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/National_Harbor/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Newington/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/North_Springfield/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Oakton/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Occoquan/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Oxon_Hill/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Purcellville/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Reston/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Rockville/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Round_Hill/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Silver_Spring/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/South_Riding/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Springfield/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Stafford/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Sterling/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Stone_Ridge/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Triangle/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Tysons/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Upper_Marlboro/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Vienna/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Waldorf/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/Washington_DC/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/West_Springfield/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Locations/woodbridge-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Navbars/moving-guides/apartment-moving-guide.html",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Navbars/moving-guides/junk-removal-northern-virginia.html",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/Navbars/moving-guides/northern-virginia-moving-guide.html",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/about-us/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/about/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/apartment-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/5-bedroom-house-moving-costs/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/affordable-movers-alexandria-va/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/affordable-movers-arlington-va/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/affordable-movers-burke-va/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/affordable-movers-falls-church-va/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/affordable-movers-fredericksburg-va/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/affordable-movers-lorton-va/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/affordable-movers-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/affordable-movers-stafford-va/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/affordable-movers-vienna-va/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/affordable-movers-washington-dc/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/affordable-movers-woodbridge-va/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/affordable-reliable-movers-fairfax-county-va/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/apartment-moving-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/apartment-to-house-move-northern-virginia-2027/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/average-moving-costs-fairfax-county-va/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/best-affordable-reliable-movers-woodbridge-va/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/best-long-distance-moving-company-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/best-movers-in-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/best-movers-northern-virginia-reviews/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/best-moving-companies-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/best-moving-company-fairfax-va/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/best-moving-company-manassas-va/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/best-places-to-live-in-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/best-time-of-year-to-move/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/can-movers-pack-for-you/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/can-movers-pack-kitchen-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/commercial-moving-guide-small-businesses-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/first-30-days-in-a-new-city-woodbridge-va/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/full-service-vs-labor-only-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/haul-bros-vs-diy-moving/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/how-does-hiring-movers-work/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/how-long-does-a-local-move-take/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/how-long-does-local-move-take-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/how-much-do-local-movers-cost-prince-william-county/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/how-much-do-movers-cost-fairfax-county-va/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/how-much-do-movers-cost-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/how-to-choose-long-distance-moving-company/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/how-to-find-reputable-moving-companies-fairfax-county/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/how-to-get-the-best-price-on-movers-in-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/how-to-move-a-washer-and-dryer/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/how-to-move-during-the-holidays/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/how-to-pack-electronics-for-moving/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/information-needed-for-moving-quote/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/local-moving-company-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/local-vs-long-distance-moving-costs/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/long-distance-moving-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/military-family-moving-tips-pcs-guide/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/military-pcs-moving-quantico-fort-belvoir/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/move-everything-or-use-storage-between-homes/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/movers-stop-at-storage-unit-during-move/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-after-buying-home-northern-virginia-2027/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-cost-woodbridge-va/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-during-home-renovation-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-from-northern-virginia-to-new-jersey/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-into-new-construction-home-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-large-fragile-items-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-large-house-northern-virginia-2027/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-to-arlington-va-2027/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-to-burke-va-guide/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-to-fredericksburg-va-2027-guide/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-to-fredericksburg-va-guide/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-to-gainesville-va-guide/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-to-great-falls-va-guide/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-to-lorton-va-guide/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-to-manassas-va-2027-guide/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-to-manassas-va-guide/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-to-mclean-va-guide/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-to-springfield-va-guide/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-to-stafford-va-guide/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-to-sterling-va-movers-guide/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-to-vienna-va-guide/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-to-woodbridge-va-guide/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/moving-with-pets-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/new-home-not-ready-on-moving-day/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/northern-virginia-interstate-movers-packing-storage/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/packing-services-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/prepare-furniture-long-distance-move/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/reliable-moving-companies-near-me-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/reputable-moving-companies-alexandria-va/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/reputable-moving-companies-prince-william-county/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/reputable-moving-companies-stafford-county/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/reserve-elevator-moving-day-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/same-day-delivery-long-distance-move/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/senior-moving-services-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/top-full-service-movers-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/top-rated-moving-company-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/townhouse-moving-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/trustworthy-local-movers-woodbridge-va/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/what-happens-after-paying-moving-deposit/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/what-movers-cannot-transport/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/what-to-do-before-movers-arrive/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/what-to-do-with-furniture-that-wont-fit/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/what-to-pack-first-when-moving/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/whats-included-in-professional-moving-services/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/why-choose-haul-bros-moving-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/winter-moving-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/woodbridge-neighborhood-moving-guide/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/blog/woodbridge-to-ashburn-moving-cost/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/claims/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/commercial-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/contact/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/customer-service/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/faq/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/house-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/how-to-pack/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/junk-removal/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/local-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/long-distance-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/long-distance-moving-from-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/long-distance/northern-virginia-to-boston-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/long-distance/northern-virginia-to-connecticut-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/long-distance/northern-virginia-to-delaware-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/long-distance/northern-virginia-to-florida-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/long-distance/northern-virginia-to-new-jersey-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/long-distance/northern-virginia-to-north-carolina-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/long-distance/northern-virginia-to-nyc-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/long-distance/northern-virginia-to-pennsylvania-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/long-distance/northern-virginia-to-philadelphia-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/long-distance/northern-virginia-to-south-carolina-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/military-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/moving-inventory/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/office-commercial-moving-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/our-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/packing-services/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/pricing/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/privacy-policy/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/professional-packing-services-northern-virginia/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/referral/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/reviews/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/senior-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/services/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/services/furniture-assembly/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/services/labor-only-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/services/last-minute-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/services/specialty-item-movers/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/services/unpacking-services/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/sitemap/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/storage-solutions/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/student-moving/",
+    "match": true
+  },
+  {
+    "url": "https://www.haulbrosmoving.com/terms-of-service/",
+    "match": true
+  }
+]

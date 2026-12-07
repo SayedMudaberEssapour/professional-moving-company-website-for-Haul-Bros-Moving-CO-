@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-07",
+  "property": "https://www.haulbrosmoving.com/",
+  "ownership": "Verified owner confirmed in Search Console Settings",
+  "report_last_updated": "2026-12-03",
+  "indexed_urls": 247,
+  "excluded_urls": 51,
+  "exclusions": {
+    "page_with_redirect": 39,
+    "historical_not_found": 9,
+    "intentional_customer_portal_noindex": 1,
+    "alternate_proper_canonical": 1,
+    "discovered_not_indexed": 1
+  },
+  "sitemap": {
+    "url": "https://www.haulbrosmoving.com/sitemap.xml",
+    "public_canonical_urls": 219,
+    "action": "Resubmitted",
+    "observed_confirmation": "Sitemap submitted successfully"
+  },
+  "historical_404_validation": {
+    "affected_urls": 9,
+    "observed_status": "Validation started",
+    "started": "2026-12-07"
+  },
+  "indexing_request": {
+    "url": "https://www.haulbrosmoving.com/blog/moving-to-arlington-va-2027/",
+    "observed_status": "Indexing requested",
+    "confirmation": "URL was added to a priority crawl queue",
+    "indexed_at_completion": false
+  },
+  "private_portal": "Retained noindex and existing access controls; no public indexing requested",
+  "core_web_vitals": "Insufficient field data in Search Console; no score claimed",
+  "live_public_page_verification": {"pages": 219, "matched_published_source": 219}
+}

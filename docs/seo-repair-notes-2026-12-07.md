@@ -32,3 +32,7 @@ Core Web Vitals: Search Console currently reports no mobile/desktop field data, 
 See [backlink strategy](backlink-strategy-2026-12-07.md) for the 90-day plan. No outreach or backlink purchase has been performed.
 
 Sources: [Google indexing requirements](https://developers.google.com/search/docs/essentials/technical), [sitemap guidance](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap), [noindex guidance](https://developers.google.com/search/docs/crawling-indexing/block-indexing), [LCP optimization](https://web.dev/articles/optimize-lcp/).
+
+## Completed Search Console actions
+
+After deployment, Google displayed **Sitemap submitted successfully** for the resubmitted XML sitemap. The nine old 404 URLs now show **Validation started — Started: 12/7/26**. The Arlington article displayed **Indexing requested** with confirmation that it was added to a priority crawl queue. This confirms the request, not that indexing has completed. All 219 live public HTML pages were compared byte-for-byte with the tested deployed source and matched. Details are recorded in `search-console-actions-2026-12-07.json` and `live-seo-verification-2026-12-07.json`.
