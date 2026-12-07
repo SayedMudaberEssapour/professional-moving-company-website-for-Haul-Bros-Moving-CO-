@@ -1,0 +1,5115 @@
+{
+  "assets/haul-bros-moving-team.webp": {
+    "optimized": "assets/optimized/haul-bros-moving-team-b50d055b.webp",
+    "width": 1280,
+    "height": 708,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-team-b50d055b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-team-b50d055b-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-team-b50d055b.webp",
+        1280
+      ]
+    ],
+    "bytes": 108766,
+    "original_bytes": 116474
+  },
+  "assets/haul-bros-long-distance-truck.webp": {
+    "optimized": "assets/optimized/haul-bros-long-distance-truck-ef0f3142.webp",
+    "width": 1280,
+    "height": 846,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-long-distance-truck-ef0f3142-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-long-distance-truck-ef0f3142-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-long-distance-truck-ef0f3142.webp",
+        1280
+      ]
+    ],
+    "bytes": 197186,
+    "original_bytes": 203906
+  },
+  "assets/haul-bros-black-gold.webp": {
+    "optimized": "assets/optimized/haul-bros-black-gold-1c829693.webp",
+    "width": 1280,
+    "height": 1077,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-black-gold-1c829693-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-black-gold-1c829693-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-black-gold-1c829693.webp",
+        1280
+      ]
+    ],
+    "bytes": 47840,
+    "original_bytes": 49682
+  },
+  "blog/moving-to-burke-va-guide/assets/haul-bros-logo.webp": {
+    "optimized": "assets/optimized/haul-bros-black-gold-1c829693.webp",
+    "width": 1280,
+    "height": 1077,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-black-gold-1c829693-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-black-gold-1c829693-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-black-gold-1c829693.webp",
+        1280
+      ]
+    ],
+    "bytes": 47840,
+    "original_bytes": 49682
+  },
+  "assets/haul-bros-commercial-moving.webp": {
+    "optimized": "assets/optimized/haul-bros-commercial-moving-ff4f70a5.webp",
+    "width": 1280,
+    "height": 821,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-commercial-moving-ff4f70a5-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-commercial-moving-ff4f70a5-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-commercial-moving-ff4f70a5.webp",
+        1280
+      ]
+    ],
+    "bytes": 86226,
+    "original_bytes": 92828
+  },
+  "assets/haul-bros-best-time-to-move.png": {
+    "optimized": "assets/optimized/haul-bros-best-time-to-move-deb51be3.webp",
+    "width": 1129,
+    "height": 1393,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-best-time-to-move-deb51be3-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-best-time-to-move-deb51be3-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-best-time-to-move-deb51be3.webp",
+        1129
+      ]
+    ],
+    "bytes": 201278,
+    "original_bytes": 2440902
+  },
+  "assets/woodbridge-moving-cost-guide.jpg": {
+    "optimized": "assets/optimized/woodbridge-moving-cost-guide-29d1935e.webp",
+    "width": 1290,
+    "height": 1512,
+    "variants": [
+      [
+        "assets/optimized/woodbridge-moving-cost-guide-29d1935e-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/woodbridge-moving-cost-guide-29d1935e-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/woodbridge-moving-cost-guide-29d1935e.webp",
+        1290
+      ]
+    ],
+    "bytes": 81384,
+    "original_bytes": 268434
+  },
+  "blog/winter-moving-northern-virginia/assets/haul-bros-mover-boxes.jpg": {
+    "optimized": "assets/optimized/woodbridge-moving-cost-guide-29d1935e.webp",
+    "width": 1290,
+    "height": 1512,
+    "variants": [
+      [
+        "assets/optimized/woodbridge-moving-cost-guide-29d1935e-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/woodbridge-moving-cost-guide-29d1935e-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/woodbridge-moving-cost-guide-29d1935e.webp",
+        1290
+      ]
+    ],
+    "bytes": 81384,
+    "original_bytes": 268434
+  },
+  "assets/haul-bros-junk-removal-truck.png": {
+    "optimized": "assets/optimized/haul-bros-junk-removal-truck-9d6a235b.webp",
+    "width": 1512,
+    "height": 1040,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-junk-removal-truck-9d6a235b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-junk-removal-truck-9d6a235b-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-junk-removal-truck-9d6a235b.webp",
+        1512
+      ]
+    ],
+    "bytes": 179488,
+    "original_bytes": 2144499
+  },
+  "assets/haul-bros-best-movers.png": {
+    "optimized": "assets/optimized/haul-bros-best-movers-f3948163.webp",
+    "width": 1373,
+    "height": 1145,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-best-movers-f3948163-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-best-movers-f3948163-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-best-movers-f3948163.webp",
+        1373
+      ]
+    ],
+    "bytes": 261864,
+    "original_bytes": 2683965
+  },
+  "blog/affordable-movers-alexandria-va/assets/haul-bros-alexandria-moving-truck.png": {
+    "optimized": "assets/optimized/haul-bros-best-movers-f3948163.webp",
+    "width": 1373,
+    "height": 1145,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-best-movers-f3948163-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-best-movers-f3948163-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-best-movers-f3948163.webp",
+        1373
+      ]
+    ],
+    "bytes": 261864,
+    "original_bytes": 2683965
+  },
+  "blog/affordable-movers-arlington-va/assets/haul-bros-arlington-moving-truck.png": {
+    "optimized": "assets/optimized/haul-bros-best-movers-f3948163.webp",
+    "width": 1373,
+    "height": 1145,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-best-movers-f3948163-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-best-movers-f3948163-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-best-movers-f3948163.webp",
+        1373
+      ]
+    ],
+    "bytes": 261864,
+    "original_bytes": 2683965
+  },
+  "assets/military-move-blog.webp": {
+    "optimized": "assets/optimized/military-move-blog-5ce20e54.webp",
+    "width": 1036,
+    "height": 546,
+    "variants": [
+      [
+        "assets/optimized/military-move-blog-5ce20e54-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/military-move-blog-5ce20e54.webp",
+        1036
+      ]
+    ],
+    "bytes": 91506,
+    "original_bytes": 103916
+  },
+  "assets/haul-bros-best-time-to-move.webp": {
+    "optimized": "assets/optimized/haul-bros-best-time-to-move-c734c567.webp",
+    "width": 1129,
+    "height": 1393,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-best-time-to-move-c734c567-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-best-time-to-move-c734c567-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-best-time-to-move-c734c567.webp",
+        1129
+      ]
+    ],
+    "bytes": 207104,
+    "original_bytes": 242580
+  },
+  "assets/haul-bros-long-distance-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-long-distance-truck-052023d0.webp",
+    "width": 1290,
+    "height": 853,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-long-distance-truck-052023d0-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-long-distance-truck-052023d0-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-long-distance-truck-052023d0.webp",
+        1290
+      ]
+    ],
+    "bytes": 225872,
+    "original_bytes": 419456
+  },
+  "blog/5-bedroom-house-moving-costs/assets/haul-bros-long-distance-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-long-distance-truck-052023d0.webp",
+    "width": 1290,
+    "height": 853,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-long-distance-truck-052023d0-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-long-distance-truck-052023d0-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-long-distance-truck-052023d0.webp",
+        1290
+      ]
+    ],
+    "bytes": 225872,
+    "original_bytes": 419456
+  },
+  "assets/482019297_122111649332782093_1916069911646613494_n.jpg": {
+    "optimized": "assets/optimized/482019297-122111649332782093-1916069911646613494-n-f2b7df13.webp",
+    "width": 766,
+    "height": 960,
+    "variants": [
+      [
+        "assets/optimized/482019297-122111649332782093-1916069911646613494-n-f2b7df13-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/482019297-122111649332782093-1916069911646613494-n-f2b7df13.webp",
+        766
+      ]
+    ],
+    "bytes": 102450,
+    "original_bytes": 116711
+  },
+  "assets/haul-bros-moving-team.png": {
+    "optimized": "assets/optimized/haul-bros-moving-team-8c4eb6b7.webp",
+    "width": 1920,
+    "height": 1062,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-team-8c4eb6b7-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-team-8c4eb6b7-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-team-8c4eb6b7.webp",
+        1920
+      ]
+    ],
+    "bytes": 199836,
+    "original_bytes": 3877472
+  },
+  "blog/5-bedroom-house-moving-costs/assets/haul-bros-moving-team.png": {
+    "optimized": "assets/optimized/haul-bros-moving-team-8c4eb6b7.webp",
+    "width": 1920,
+    "height": 1062,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-team-8c4eb6b7-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-team-8c4eb6b7-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-team-8c4eb6b7.webp",
+        1920
+      ]
+    ],
+    "bytes": 199836,
+    "original_bytes": 3877472
+  },
+  "assets/haul-bros-junk-removal.png": {
+    "optimized": "assets/optimized/haul-bros-junk-removal-0e535654.webp",
+    "width": 1408,
+    "height": 768,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-junk-removal-0e535654-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-junk-removal-0e535654-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-junk-removal-0e535654.webp",
+        1408
+      ]
+    ],
+    "bytes": 178384,
+    "original_bytes": 3238312
+  },
+  "assets/haul-bros-storage.png": {
+    "optimized": "assets/optimized/haul-bros-storage-4295d11b.webp",
+    "width": 1571,
+    "height": 1001,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-storage-4295d11b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-storage-4295d11b-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-storage-4295d11b.webp",
+        1571
+      ]
+    ],
+    "bytes": 225684,
+    "original_bytes": 2305539
+  },
+  "blog/affordable-movers-falls-church-va/assets/haul-bros-falls-church-storage.png": {
+    "optimized": "assets/optimized/haul-bros-storage-4295d11b.webp",
+    "width": 1571,
+    "height": 1001,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-storage-4295d11b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-storage-4295d11b-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-storage-4295d11b.webp",
+        1571
+      ]
+    ],
+    "bytes": 225684,
+    "original_bytes": 2305539
+  },
+  "assets/haul-bros-apartment-moving.webp": {
+    "optimized": "assets/optimized/haul-bros-apartment-moving-8c8f84ac.webp",
+    "width": 1106,
+    "height": 1280,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-apartment-moving-8c8f84ac-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-8c8f84ac-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-8c8f84ac.webp",
+        1106
+      ]
+    ],
+    "bytes": 65474,
+    "original_bytes": 70594
+  },
+  "assets/haul-bros-junk-removal.webp": {
+    "optimized": "assets/optimized/haul-bros-junk-removal-8febd40e.webp",
+    "width": 1280,
+    "height": 698,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-junk-removal-8febd40e-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-junk-removal-8febd40e-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-junk-removal-8febd40e.webp",
+        1280
+      ]
+    ],
+    "bytes": 136618,
+    "original_bytes": 141052
+  },
+  "assets/haul-bros-location-fleet.jpg": {
+    "optimized": "assets/optimized/haul-bros-location-fleet-109dcc32.webp",
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-location-fleet-109dcc32-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-location-fleet-109dcc32-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-location-fleet-109dcc32.webp",
+        1672
+      ]
+    ],
+    "bytes": 230596,
+    "original_bytes": 592303
+  },
+  "assets/haul-bros-holiday-truck.webp": {
+    "optimized": "assets/optimized/haul-bros-holiday-truck-02d4a2bd.webp",
+    "width": 1336,
+    "height": 1024,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-holiday-truck-02d4a2bd-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-holiday-truck-02d4a2bd-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-holiday-truck-02d4a2bd.webp",
+        1336
+      ]
+    ],
+    "bytes": 181530,
+    "original_bytes": 202094
+  },
+  "assets/haul-bros-tv-packing.png": {
+    "optimized": "assets/optimized/haul-bros-tv-packing-ec800041.webp",
+    "width": 1024,
+    "height": 1118,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-tv-packing-ec800041-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-tv-packing-ec800041.webp",
+        1024
+      ]
+    ],
+    "bytes": 112626,
+    "original_bytes": 2119179
+  },
+  "assets/service-storage.jpg": {
+    "optimized": "assets/optimized/service-storage-6c4239ba.webp",
+    "width": 1400,
+    "height": 892,
+    "variants": [
+      [
+        "assets/optimized/service-storage-6c4239ba-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/service-storage-6c4239ba-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/service-storage-6c4239ba.webp",
+        1400
+      ]
+    ],
+    "bytes": 175098,
+    "original_bytes": 400496
+  },
+  "assets/haul-bros-local-moving-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-local-moving-truck-341eefad.webp",
+    "width": 1289,
+    "height": 1706,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-local-moving-truck-341eefad-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-local-moving-truck-341eefad-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-local-moving-truck-341eefad.webp",
+        1289
+      ]
+    ],
+    "bytes": 267108,
+    "original_bytes": 557277
+  },
+  "blog/how-does-hiring-movers-work/assets/haul-bros-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-local-moving-truck-341eefad.webp",
+    "width": 1289,
+    "height": 1706,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-local-moving-truck-341eefad-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-local-moving-truck-341eefad-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-local-moving-truck-341eefad.webp",
+        1289
+      ]
+    ],
+    "bytes": 267108,
+    "original_bytes": 557277
+  },
+  "blog/moving-to-woodbridge-va-guide/assets/haul-bros-moving-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-local-moving-truck-341eefad.webp",
+    "width": 1289,
+    "height": 1706,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-local-moving-truck-341eefad-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-local-moving-truck-341eefad-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-local-moving-truck-341eefad.webp",
+        1289
+      ]
+    ],
+    "bytes": 267108,
+    "original_bytes": 557277
+  },
+  "blog/moving-to-sterling-va-movers-guide/assets/haul-bros-moving-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-local-moving-truck-341eefad.webp",
+    "width": 1289,
+    "height": 1706,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-local-moving-truck-341eefad-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-local-moving-truck-341eefad-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-local-moving-truck-341eefad.webp",
+        1289
+      ]
+    ],
+    "bytes": 267108,
+    "original_bytes": 557277
+  },
+  "blog/moving-to-manassas-va-guide/assets/haul-bros-moving-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-local-moving-truck-341eefad.webp",
+    "width": 1289,
+    "height": 1706,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-local-moving-truck-341eefad-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-local-moving-truck-341eefad-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-local-moving-truck-341eefad.webp",
+        1289
+      ]
+    ],
+    "bytes": 267108,
+    "original_bytes": 557277
+  },
+  "assets/blog-fleet-trucks.png": {
+    "optimized": "assets/optimized/blog-fleet-trucks-0d6065e7.webp",
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      [
+        "assets/optimized/blog-fleet-trucks-0d6065e7-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/blog-fleet-trucks-0d6065e7-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/blog-fleet-trucks-0d6065e7.webp",
+        1536
+      ]
+    ],
+    "bytes": 224440,
+    "original_bytes": 2573574
+  },
+  "assets/haul-bros-packed-moving-boxes.jpg": {
+    "optimized": "assets/optimized/haul-bros-packed-moving-boxes-abed31f2.webp",
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-packed-moving-boxes-abed31f2-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-packed-moving-boxes-abed31f2-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-packed-moving-boxes-abed31f2.webp",
+        1200
+      ]
+    ],
+    "bytes": 120392,
+    "original_bytes": 329826
+  },
+  "assets/haul-bros-best-movers.webp": {
+    "optimized": "assets/optimized/haul-bros-best-movers-0205aff4.webp",
+    "width": 1373,
+    "height": 1145,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-best-movers-0205aff4-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-best-movers-0205aff4-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-best-movers-0205aff4.webp",
+        1373
+      ]
+    ],
+    "bytes": 271986,
+    "original_bytes": 312512
+  },
+  "assets/LOGO 2.webp": {
+    "optimized": "assets/optimized/logo-2-e64f8460.webp",
+    "width": 1280,
+    "height": 1169,
+    "variants": [
+      [
+        "assets/optimized/logo-2-e64f8460-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/logo-2-e64f8460-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/logo-2-e64f8460.webp",
+        1280
+      ]
+    ],
+    "bytes": 44372,
+    "original_bytes": 45218
+  },
+  "assets/haul-bros-apartment-moving.jpg": {
+    "optimized": "assets/optimized/haul-bros-apartment-moving-d7aa0dd1.webp",
+    "width": 1290,
+    "height": 1493,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-apartment-moving-d7aa0dd1-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-d7aa0dd1-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-d7aa0dd1.webp",
+        1290
+      ]
+    ],
+    "bytes": 89288,
+    "original_bytes": 287972
+  },
+  "assets/LOGO 2.png": {
+    "optimized": "assets/optimized/logo-2-dbacc265.webp",
+    "width": 1570,
+    "height": 1434,
+    "variants": [
+      [
+        "assets/optimized/logo-2-dbacc265-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/logo-2-dbacc265-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/logo-2-dbacc265.webp",
+        1570
+      ]
+    ],
+    "bytes": 60832,
+    "original_bytes": 300265
+  },
+  "assets/military-move-blog.png": {
+    "optimized": "assets/optimized/military-move-blog-78fee1a5.webp",
+    "width": 1036,
+    "height": 546,
+    "variants": [
+      [
+        "assets/optimized/military-move-blog-78fee1a5-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/military-move-blog-78fee1a5.webp",
+        1036
+      ]
+    ],
+    "bytes": 85822,
+    "original_bytes": 1212016
+  },
+  "assets/haul-bros-holiday-truck.png": {
+    "optimized": "assets/optimized/haul-bros-holiday-truck-6bef985f.webp",
+    "width": 1336,
+    "height": 1024,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-holiday-truck-6bef985f-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-holiday-truck-6bef985f-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-holiday-truck-6bef985f.webp",
+        1336
+      ]
+    ],
+    "bytes": 170284,
+    "original_bytes": 2677847
+  },
+  "assets/haul-bros-mountain-highway-hero.jpg": {
+    "optimized": "assets/optimized/haul-bros-mountain-highway-hero-54f6b270.webp",
+    "width": 1920,
+    "height": 1263,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-mountain-highway-hero-54f6b270-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-mountain-highway-hero-54f6b270-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-mountain-highway-hero-54f6b270.webp",
+        1920
+      ]
+    ],
+    "bytes": 308378,
+    "original_bytes": 843986
+  },
+  "assets/482019297_122111649332782093_1916069911646613494_n.webp": {
+    "optimized": "assets/optimized/482019297-122111649332782093-1916069911646613494-n-57d4c45c.webp",
+    "width": 766,
+    "height": 960,
+    "variants": [
+      [
+        "assets/optimized/482019297-122111649332782093-1916069911646613494-n-57d4c45c-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/482019297-122111649332782093-1916069911646613494-n-57d4c45c.webp",
+        766
+      ]
+    ],
+    "bytes": 99060,
+    "original_bytes": 102450
+  },
+  "assets/haul-bros-tv-packing.webp": {
+    "optimized": "assets/optimized/haul-bros-tv-packing-221510e8.webp",
+    "width": 1024,
+    "height": 1118,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-tv-packing-221510e8-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-tv-packing-221510e8.webp",
+        1024
+      ]
+    ],
+    "bytes": 114696,
+    "original_bytes": 135466
+  },
+  "assets/haul-bros-crew-and-trucks.jpg": {
+    "optimized": "assets/optimized/haul-bros-crew-and-trucks-54ac9d70.webp",
+    "width": 1400,
+    "height": 894,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-crew-and-trucks-54ac9d70-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-trucks-54ac9d70-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-trucks-54ac9d70.webp",
+        1400
+      ]
+    ],
+    "bytes": 91290,
+    "original_bytes": 275449
+  },
+  "assets/haul-bros-commercial-moving.png": {
+    "optimized": "assets/optimized/haul-bros-commercial-moving-9401a825.webp",
+    "width": 1566,
+    "height": 1005,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-commercial-moving-9401a825-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-commercial-moving-9401a825-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-commercial-moving-9401a825.webp",
+        1566
+      ]
+    ],
+    "bytes": 125130,
+    "original_bytes": 2042015
+  },
+  "blog/affordable-movers-washington-dc/assets/haul-bros-trucks-at-yard.png": {
+    "optimized": "assets/optimized/haul-bros-commercial-moving-9401a825.webp",
+    "width": 1566,
+    "height": 1005,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-commercial-moving-9401a825-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-commercial-moving-9401a825-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-commercial-moving-9401a825.webp",
+        1566
+      ]
+    ],
+    "bytes": 125130,
+    "original_bytes": 2042015
+  },
+  "blog/5-bedroom-house-moving-costs/assets/haul-bros-trucks-yard.png": {
+    "optimized": "assets/optimized/haul-bros-commercial-moving-9401a825.webp",
+    "width": 1566,
+    "height": 1005,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-commercial-moving-9401a825-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-commercial-moving-9401a825-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-commercial-moving-9401a825.webp",
+        1566
+      ]
+    ],
+    "bytes": 125130,
+    "original_bytes": 2042015
+  },
+  "assets/haul-bros-furniture-assembly.png": {
+    "optimized": "assets/optimized/haul-bros-furniture-assembly-4866c9e6.webp",
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-furniture-assembly-4866c9e6-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-furniture-assembly-4866c9e6-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-furniture-assembly-4866c9e6.webp",
+        1254
+      ]
+    ],
+    "bytes": 111848,
+    "original_bytes": 1969901
+  },
+  "assets/haul-bros-commercial-moves.png": {
+    "optimized": "assets/optimized/haul-bros-commercial-moves-0e5b850c.webp",
+    "width": 1486,
+    "height": 1059,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-commercial-moves-0e5b850c-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-commercial-moves-0e5b850c-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-commercial-moves-0e5b850c.webp",
+        1486
+      ]
+    ],
+    "bytes": 243214,
+    "original_bytes": 2459188
+  },
+  "blog/how-to-get-the-best-price-on-movers-in-virginia/assets/commercial-haulbros.png": {
+    "optimized": "assets/optimized/haul-bros-commercial-moves-0e5b850c.webp",
+    "width": 1486,
+    "height": 1059,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-commercial-moves-0e5b850c-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-commercial-moves-0e5b850c-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-commercial-moves-0e5b850c.webp",
+        1486
+      ]
+    ],
+    "bytes": 243214,
+    "original_bytes": 2459188
+  },
+  "blog/affordable-movers-burke-va/assets/haul-bros-commercial-truck.png": {
+    "optimized": "assets/optimized/haul-bros-commercial-moves-0e5b850c.webp",
+    "width": 1486,
+    "height": 1059,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-commercial-moves-0e5b850c-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-commercial-moves-0e5b850c-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-commercial-moves-0e5b850c.webp",
+        1486
+      ]
+    ],
+    "bytes": 243214,
+    "original_bytes": 2459188
+  },
+  "assets/about-fleet-and-crew.webp": {
+    "optimized": "assets/optimized/about-fleet-and-crew-b4380a10.webp",
+    "width": 1578,
+    "height": 996,
+    "variants": [
+      [
+        "assets/optimized/about-fleet-and-crew-b4380a10-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/about-fleet-and-crew-b4380a10-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/about-fleet-and-crew-b4380a10.webp",
+        1578
+      ]
+    ],
+    "bytes": 309504,
+    "original_bytes": 2071718
+  },
+  "blog/what-to-do-with-furniture-that-wont-fit/assets/haul-bros-fleet-crew-dusk.webp": {
+    "optimized": "assets/optimized/about-fleet-and-crew-b4380a10.webp",
+    "width": 1578,
+    "height": 996,
+    "variants": [
+      [
+        "assets/optimized/about-fleet-and-crew-b4380a10-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/about-fleet-and-crew-b4380a10-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/about-fleet-and-crew-b4380a10.webp",
+        1578
+      ]
+    ],
+    "bytes": 309504,
+    "original_bytes": 2071718
+  },
+  "blog/how-to-choose-long-distance-moving-company/assets/haul-bros-fleet-crew-dusk.webp": {
+    "optimized": "assets/optimized/about-fleet-and-crew-b4380a10.webp",
+    "width": 1578,
+    "height": 996,
+    "variants": [
+      [
+        "assets/optimized/about-fleet-and-crew-b4380a10-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/about-fleet-and-crew-b4380a10-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/about-fleet-and-crew-b4380a10.webp",
+        1578
+      ]
+    ],
+    "bytes": 309504,
+    "original_bytes": 2071718
+  },
+  "assets/haul-bros-professional-packing.png": {
+    "optimized": "assets/optimized/haul-bros-professional-packing-e0cb5e90.webp",
+    "width": 1920,
+    "height": 1049,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-professional-packing-e0cb5e90-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-professional-packing-e0cb5e90-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-professional-packing-e0cb5e90.webp",
+        1920
+      ]
+    ],
+    "bytes": 121338,
+    "original_bytes": 3414389
+  },
+  "assets/service-furniture-assembly.jpg": {
+    "optimized": "assets/optimized/service-furniture-assembly-55105b01.webp",
+    "width": 1400,
+    "height": 1400,
+    "variants": [
+      [
+        "assets/optimized/service-furniture-assembly-55105b01-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/service-furniture-assembly-55105b01-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/service-furniture-assembly-55105b01.webp",
+        1400
+      ]
+    ],
+    "bytes": 118378,
+    "original_bytes": 353961
+  },
+  "assets/haul-bros-black-gold.png": {
+    "optimized": "assets/optimized/haul-bros-black-gold-b9fe578f.webp",
+    "width": 1367,
+    "height": 1150,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-black-gold-b9fe578f-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-black-gold-b9fe578f-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-black-gold-b9fe578f.webp",
+        1367
+      ]
+    ],
+    "bytes": 55756,
+    "original_bytes": 683442
+  },
+  "blog/best-movers-northern-virginia-reviews/assets/haul-bros-logo.png": {
+    "optimized": "assets/optimized/haul-bros-black-gold-b9fe578f.webp",
+    "width": 1367,
+    "height": 1150,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-black-gold-b9fe578f-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-black-gold-b9fe578f-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-black-gold-b9fe578f.webp",
+        1367
+      ]
+    ],
+    "bytes": 55756,
+    "original_bytes": 683442
+  },
+  "assets/haul-bros-packing.webp": {
+    "optimized": "assets/optimized/haul-bros-packing-faf98a52.webp",
+    "width": 956,
+    "height": 1128,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-packing-faf98a52-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-packing-faf98a52.webp",
+        956
+      ]
+    ],
+    "bytes": 105762,
+    "original_bytes": 114752
+  },
+  "assets/haul-bros-woodbridge-moving.webp": {
+    "optimized": "assets/optimized/haul-bros-woodbridge-moving-8ef77331.webp",
+    "width": 924,
+    "height": 1098,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-woodbridge-moving-8ef77331-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-woodbridge-moving-8ef77331.webp",
+        924
+      ]
+    ],
+    "bytes": 152386,
+    "original_bytes": 174612
+  },
+  "blog/what-to-pack-first-when-moving/assets/haul-bros-room-by-room-packing.jpg": {
+    "optimized": "assets/optimized/haul-bros-room-by-room-packing-90f16f95.webp",
+    "width": 1600,
+    "height": 977,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-room-by-room-packing-90f16f95-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-room-by-room-packing-90f16f95-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-room-by-room-packing-90f16f95.webp",
+        1600
+      ]
+    ],
+    "bytes": 162286,
+    "original_bytes": 402795
+  },
+  "blog/what-to-pack-first-when-moving/assets/haul-bros-packing-labeled-room-boxes.jpg": {
+    "optimized": "assets/optimized/haul-bros-packing-labeled-room-boxes-b930563e.webp",
+    "width": 1600,
+    "height": 914,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-packing-labeled-room-boxes-b930563e-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-packing-labeled-room-boxes-b930563e-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-packing-labeled-room-boxes-b930563e.webp",
+        1600
+      ]
+    ],
+    "bytes": 143416,
+    "original_bytes": 352533
+  },
+  "blog/can-movers-pack-kitchen-northern-virginia/assets/haul-bros-packer-apartment-boxes.jpg": {
+    "optimized": "assets/optimized/haul-bros-packing-labeled-room-boxes-b930563e.webp",
+    "width": 1600,
+    "height": 914,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-packing-labeled-room-boxes-b930563e-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-packing-labeled-room-boxes-b930563e-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-packing-labeled-room-boxes-b930563e.webp",
+        1600
+      ]
+    ],
+    "bytes": 143416,
+    "original_bytes": 352533
+  },
+  "blog/what-to-pack-first-when-moving/assets/haul-bros-first-night-moving-boxes.jpg": {
+    "optimized": "assets/optimized/haul-bros-first-night-moving-boxes-2edc5844.webp",
+    "width": 1600,
+    "height": 1280,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-first-night-moving-boxes-2edc5844-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-first-night-moving-boxes-2edc5844-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-first-night-moving-boxes-2edc5844.webp",
+        1600
+      ]
+    ],
+    "bytes": 166084,
+    "original_bytes": 457065
+  },
+  "blog/top-full-service-movers-northern-virginia/assets/haul-bros-moving-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-moving-truck-a395d44a.webp",
+    "width": 1098,
+    "height": 1920,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-truck-a395d44a-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-truck-a395d44a.webp",
+        1098
+      ]
+    ],
+    "bytes": 300798,
+    "original_bytes": 754415
+  },
+  "blog/moving-to-arlington-va-2027/assets/haul-bros-truck-apartment-access.jpg": {
+    "optimized": "assets/optimized/haul-bros-truck-apartment-access-5645c7fb.webp",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-truck-apartment-access-5645c7fb-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-truck-apartment-access-5645c7fb-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-truck-apartment-access-5645c7fb.webp",
+        1200
+      ]
+    ],
+    "bytes": 439302,
+    "original_bytes": 802471
+  },
+  "blog/reserve-elevator-moving-day-northern-virginia/assets/haul-bros-truck-apartment-building.jpg": {
+    "optimized": "assets/optimized/haul-bros-truck-apartment-access-5645c7fb.webp",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-truck-apartment-access-5645c7fb-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-truck-apartment-access-5645c7fb-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-truck-apartment-access-5645c7fb.webp",
+        1200
+      ]
+    ],
+    "bytes": 439302,
+    "original_bytes": 802471
+  },
+  "blog/moving-to-arlington-va-2027/assets/haul-bros-apartment-loading-entrance.jpg": {
+    "optimized": "assets/optimized/haul-bros-apartment-loading-entrance-c9e87c22.webp",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-apartment-loading-entrance-c9e87c22-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-loading-entrance-c9e87c22-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-loading-entrance-c9e87c22.webp",
+        1200
+      ]
+    ],
+    "bytes": 535440,
+    "original_bytes": 907643
+  },
+  "blog/reserve-elevator-moving-day-northern-virginia/assets/moving-truck-apartment-loading-area.jpg": {
+    "optimized": "assets/optimized/haul-bros-apartment-loading-entrance-c9e87c22.webp",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-apartment-loading-entrance-c9e87c22-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-loading-entrance-c9e87c22-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-loading-entrance-c9e87c22.webp",
+        1200
+      ]
+    ],
+    "bytes": 535440,
+    "original_bytes": 907643
+  },
+  "blog/moving-to-arlington-va-2027/assets/haul-bros-truck-house-driveway.jpg": {
+    "optimized": "assets/optimized/haul-bros-truck-house-driveway-0a7ea558.webp",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-truck-house-driveway-0a7ea558-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-truck-house-driveway-0a7ea558-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-truck-house-driveway-0a7ea558.webp",
+        1200
+      ]
+    ],
+    "bytes": 340902,
+    "original_bytes": 603319
+  },
+  "blog/what-happens-after-paying-moving-deposit/assets/haul-bros-truck-at-residential-pickup.jpg": {
+    "optimized": "assets/optimized/haul-bros-truck-house-driveway-0a7ea558.webp",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-truck-house-driveway-0a7ea558-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-truck-house-driveway-0a7ea558-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-truck-house-driveway-0a7ea558.webp",
+        1200
+      ]
+    ],
+    "bytes": 340902,
+    "original_bytes": 603319
+  },
+  "blog/information-needed-for-moving-quote/assets/haul-bros-truck-residential-driveway.jpg": {
+    "optimized": "assets/optimized/haul-bros-truck-house-driveway-0a7ea558.webp",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-truck-house-driveway-0a7ea558-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-truck-house-driveway-0a7ea558-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-truck-house-driveway-0a7ea558.webp",
+        1200
+      ]
+    ],
+    "bytes": 340902,
+    "original_bytes": 603319
+  },
+  "blog/affordable-movers-fredericksburg-va/assets/haul-bros-smiling-move-in.png": {
+    "optimized": "assets/optimized/haul-bros-smiling-move-in-9d91696f.webp",
+    "width": 1523,
+    "height": 1033,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-smiling-move-in-9d91696f-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-smiling-move-in-9d91696f-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-smiling-move-in-9d91696f.webp",
+        1523
+      ]
+    ],
+    "bytes": 122318,
+    "original_bytes": 1987352
+  },
+  "blog/local-moving-company-northern-virginia/assets/labeled-apartment-moving-boxes.jpg": {
+    "optimized": "assets/optimized/labeled-apartment-moving-boxes-3f121f55.webp",
+    "width": 1206,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/labeled-apartment-moving-boxes-3f121f55-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/labeled-apartment-moving-boxes-3f121f55-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/labeled-apartment-moving-boxes-3f121f55.webp",
+        1206
+      ]
+    ],
+    "bytes": 109646,
+    "original_bytes": 420745
+  },
+  "blog/how-long-does-local-move-take-northern-virginia/assets/moving-boxes-by-room.jpg": {
+    "optimized": "assets/optimized/labeled-apartment-moving-boxes-3f121f55.webp",
+    "width": 1206,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/labeled-apartment-moving-boxes-3f121f55-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/labeled-apartment-moving-boxes-3f121f55-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/labeled-apartment-moving-boxes-3f121f55.webp",
+        1206
+      ]
+    ],
+    "bytes": 109646,
+    "original_bytes": 420745
+  },
+  "blog/apartment-to-house-move-northern-virginia-2027/assets/apartment-to-house-moving-boxes.jpg": {
+    "optimized": "assets/optimized/labeled-apartment-moving-boxes-3f121f55.webp",
+    "width": 1206,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/labeled-apartment-moving-boxes-3f121f55-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/labeled-apartment-moving-boxes-3f121f55-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/labeled-apartment-moving-boxes-3f121f55.webp",
+        1206
+      ]
+    ],
+    "bytes": 109646,
+    "original_bytes": 420745
+  },
+  "blog/local-moving-company-northern-virginia/assets/moving-day-wardrobe-boxes.jpg": {
+    "optimized": "assets/optimized/moving-day-wardrobe-boxes-38c813c9.webp",
+    "width": 1600,
+    "height": 1283,
+    "variants": [
+      [
+        "assets/optimized/moving-day-wardrobe-boxes-38c813c9-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/moving-day-wardrobe-boxes-38c813c9-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/moving-day-wardrobe-boxes-38c813c9.webp",
+        1600
+      ]
+    ],
+    "bytes": 178770,
+    "original_bytes": 580436
+  },
+  "blog/local-moving-company-northern-virginia/assets/moving-boxes-through-doorway.jpg": {
+    "optimized": "assets/optimized/moving-boxes-through-doorway-85538b0a.webp",
+    "width": 1365,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/moving-boxes-through-doorway-85538b0a-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/moving-boxes-through-doorway-85538b0a-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/moving-boxes-through-doorway-85538b0a.webp",
+        1365
+      ]
+    ],
+    "bytes": 79680,
+    "original_bytes": 362947
+  },
+  "blog/local-moving-company-northern-virginia/assets/haul-bros-packing-for-local-move.jpg": {
+    "optimized": "assets/optimized/haul-bros-packing-for-local-move-c93af691.webp",
+    "width": 1600,
+    "height": 914,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-packing-for-local-move-c93af691-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-packing-for-local-move-c93af691-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-packing-for-local-move-c93af691.webp",
+        1600
+      ]
+    ],
+    "bytes": 142722,
+    "original_bytes": 412242
+  },
+  "blog/moving-into-new-construction-home-northern-virginia/assets/haul-bros-moving-boxes.png": {
+    "optimized": "assets/optimized/haul-bros-moving-boxes-a28ec67f.webp",
+    "width": 1124,
+    "height": 1399,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-boxes-a28ec67f-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-boxes-a28ec67f-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-boxes-a28ec67f.webp",
+        1124
+      ]
+    ],
+    "bytes": 131118,
+    "original_bytes": 2114656
+  },
+  "blog/moving-to-woodbridge-va-guide/assets/haul-bros-packing-moving-day.png": {
+    "optimized": "assets/optimized/haul-bros-moving-boxes-a28ec67f.webp",
+    "width": 1124,
+    "height": 1399,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-boxes-a28ec67f-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-boxes-a28ec67f-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-boxes-a28ec67f.webp",
+        1124
+      ]
+    ],
+    "bytes": 131118,
+    "original_bytes": 2114656
+  },
+  "blog/moving-into-new-construction-home-northern-virginia/assets/new-construction-home-moving-northern-virginia.png": {
+    "optimized": "assets/optimized/new-construction-home-moving-northern-virginia-b5b93e8a.webp",
+    "width": 1476,
+    "height": 984,
+    "variants": [
+      [
+        "assets/optimized/new-construction-home-moving-northern-virginia-b5b93e8a-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/new-construction-home-moving-northern-virginia-b5b93e8a-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/new-construction-home-moving-northern-virginia-b5b93e8a.webp",
+        1476
+      ]
+    ],
+    "bytes": 208414,
+    "original_bytes": 2771615
+  },
+  "blog/moving-into-new-construction-home-northern-virginia/assets/haul-bros-moving-day-pup.png": {
+    "optimized": "assets/optimized/haul-bros-moving-day-pup-4beb4617.webp",
+    "width": 1101,
+    "height": 1429,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-day-pup-4beb4617-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-pup-4beb4617.webp",
+        1101
+      ]
+    ],
+    "bytes": 219470,
+    "original_bytes": 2690579
+  },
+  "blog/townhouse-moving-northern-virginia/assets/haul-bros-moving-day-pup.png": {
+    "optimized": "assets/optimized/haul-bros-moving-day-pup-4beb4617.webp",
+    "width": 1101,
+    "height": 1429,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-day-pup-4beb4617-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-pup-4beb4617.webp",
+        1101
+      ]
+    ],
+    "bytes": 219470,
+    "original_bytes": 2690579
+  },
+  "blog/what-to-do-before-movers-arrive/assets/wardrobe-box-moving-day.jpg": {
+    "optimized": "assets/optimized/wardrobe-box-moving-day-2e02e11a.webp",
+    "width": 1202,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/wardrobe-box-moving-day-2e02e11a-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/wardrobe-box-moving-day-2e02e11a-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/wardrobe-box-moving-day-2e02e11a.webp",
+        1202
+      ]
+    ],
+    "bytes": 72600,
+    "original_bytes": 262176
+  },
+  "blog/what-to-do-before-movers-arrive/assets/haul-bros-moving-truck-lineup.jpg": {
+    "optimized": "assets/optimized/haul-bros-moving-truck-lineup-3b84f6f9.webp",
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-truck-lineup-3b84f6f9-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-truck-lineup-3b84f6f9-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-truck-lineup-3b84f6f9.webp",
+        1600
+      ]
+    ],
+    "bytes": 185984,
+    "original_bytes": 427353
+  },
+  "blog/moving-from-northern-virginia-to-new-jersey/assets/haul-bros-moving-fleet.jpg": {
+    "optimized": "assets/optimized/haul-bros-moving-truck-lineup-3b84f6f9.webp",
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-truck-lineup-3b84f6f9-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-truck-lineup-3b84f6f9-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-truck-lineup-3b84f6f9.webp",
+        1600
+      ]
+    ],
+    "bytes": 185984,
+    "original_bytes": 427353
+  },
+  "blog/what-to-do-before-movers-arrive/assets/haul-bros-truck-moving-preparation.jpg": {
+    "optimized": "assets/optimized/haul-bros-truck-moving-preparation-e1b4bc39.webp",
+    "width": 1600,
+    "height": 1093,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-truck-moving-preparation-e1b4bc39-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-truck-moving-preparation-e1b4bc39-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-truck-moving-preparation-e1b4bc39.webp",
+        1600
+      ]
+    ],
+    "bytes": 159052,
+    "original_bytes": 441092
+  },
+  "blog/how-long-does-local-move-take-northern-virginia/assets/packed-boxes-in-city-apartment.jpg": {
+    "optimized": "assets/optimized/packed-boxes-in-city-apartment-85131e01.webp",
+    "width": 1600,
+    "height": 977,
+    "variants": [
+      [
+        "assets/optimized/packed-boxes-in-city-apartment-85131e01-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/packed-boxes-in-city-apartment-85131e01-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/packed-boxes-in-city-apartment-85131e01.webp",
+        1600
+      ]
+    ],
+    "bytes": 123420,
+    "original_bytes": 391924
+  },
+  "blog/apartment-to-house-move-northern-virginia-2027/assets/apartment-moving-packed-boxes.jpg": {
+    "optimized": "assets/optimized/packed-boxes-in-city-apartment-85131e01.webp",
+    "width": 1600,
+    "height": 977,
+    "variants": [
+      [
+        "assets/optimized/packed-boxes-in-city-apartment-85131e01-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/packed-boxes-in-city-apartment-85131e01-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/packed-boxes-in-city-apartment-85131e01.webp",
+        1600
+      ]
+    ],
+    "bytes": 123420,
+    "original_bytes": 391924
+  },
+  "blog/how-long-does-local-move-take-northern-virginia/assets/household-box-inventory.jpg": {
+    "optimized": "assets/optimized/household-box-inventory-dd73fdf4.webp",
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/household-box-inventory-dd73fdf4-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/household-box-inventory-dd73fdf4-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/household-box-inventory-dd73fdf4.webp",
+        1600
+      ]
+    ],
+    "bytes": 164094,
+    "original_bytes": 580175
+  },
+  "blog/northern-virginia-interstate-movers-packing-storage/assets/haul-bros-boxes-for-storage.jpg": {
+    "optimized": "assets/optimized/household-box-inventory-dd73fdf4.webp",
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/household-box-inventory-dd73fdf4-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/household-box-inventory-dd73fdf4-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/household-box-inventory-dd73fdf4.webp",
+        1600
+      ]
+    ],
+    "bytes": 164094,
+    "original_bytes": 580175
+  },
+  "blog/moving-large-house-northern-virginia-2027/assets/labeled-moving-boxes.jpg": {
+    "optimized": "assets/optimized/household-box-inventory-dd73fdf4.webp",
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/household-box-inventory-dd73fdf4-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/household-box-inventory-dd73fdf4-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/household-box-inventory-dd73fdf4.webp",
+        1600
+      ]
+    ],
+    "bytes": 164094,
+    "original_bytes": 580175
+  },
+  "blog/apartment-to-house-move-northern-virginia-2027/assets/apartment-to-house-storage-boxes.jpg": {
+    "optimized": "assets/optimized/household-box-inventory-dd73fdf4.webp",
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/household-box-inventory-dd73fdf4-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/household-box-inventory-dd73fdf4-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/household-box-inventory-dd73fdf4.webp",
+        1600
+      ]
+    ],
+    "bytes": 164094,
+    "original_bytes": 580175
+  },
+  "blog/how-long-does-local-move-take-northern-virginia/assets/haul-bros-box-stack.jpg": {
+    "optimized": "assets/optimized/haul-bros-box-stack-c71173a6.webp",
+    "width": 1468,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-box-stack-c71173a6-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-box-stack-c71173a6-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-box-stack-c71173a6.webp",
+        1468
+      ]
+    ],
+    "bytes": 215952,
+    "original_bytes": 697799
+  },
+  "blog/commercial-moving-guide-small-businesses-northern-virginia/assets/haul-bros-office-relocation.png": {
+    "optimized": "assets/optimized/haul-bros-office-relocation-f9cc7aaf.webp",
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-office-relocation-f9cc7aaf-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-office-relocation-f9cc7aaf-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-office-relocation-f9cc7aaf.webp",
+        1536
+      ]
+    ],
+    "bytes": 202240,
+    "original_bytes": 2419614
+  },
+  "blog/commercial-moving-guide-small-businesses-northern-virginia/assets/professional-office-relocation.png": {
+    "optimized": "assets/optimized/professional-office-relocation-4a3f45e7.webp",
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      [
+        "assets/optimized/professional-office-relocation-4a3f45e7-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/professional-office-relocation-4a3f45e7-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/professional-office-relocation-4a3f45e7.webp",
+        1536
+      ]
+    ],
+    "bytes": 167608,
+    "original_bytes": 2227419
+  },
+  "blog/reputable-moving-companies-prince-william-county/assets/haul-bros-move-storage.jpg": {
+    "optimized": "assets/optimized/haul-bros-move-storage-4c348db7.webp",
+    "width": 1094,
+    "height": 1920,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-move-storage-4c348db7-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-move-storage-4c348db7.webp",
+        1094
+      ]
+    ],
+    "bytes": 392864,
+    "original_bytes": 539368
+  },
+  "blog/can-movers-pack-kitchen-northern-virginia/assets/haul-bros-labeled-packing-boxes.jpg": {
+    "optimized": "assets/optimized/haul-bros-labeled-packing-boxes-5b057931.webp",
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-labeled-packing-boxes-5b057931-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-labeled-packing-boxes-5b057931-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-labeled-packing-boxes-5b057931.webp",
+        1600
+      ]
+    ],
+    "bytes": 165154,
+    "original_bytes": 487353
+  },
+  "blog/what-to-do-with-furniture-that-wont-fit/assets/haul-bros-labeled-storage-boxes.jpg": {
+    "optimized": "assets/optimized/haul-bros-labeled-packing-boxes-5b057931.webp",
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-labeled-packing-boxes-5b057931-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-labeled-packing-boxes-5b057931-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-labeled-packing-boxes-5b057931.webp",
+        1600
+      ]
+    ],
+    "bytes": 165154,
+    "original_bytes": 487353
+  },
+  "blog/what-happens-after-paying-moving-deposit/assets/haul-bros-boxes-storage-room.jpg": {
+    "optimized": "assets/optimized/haul-bros-labeled-packing-boxes-5b057931.webp",
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-labeled-packing-boxes-5b057931-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-labeled-packing-boxes-5b057931-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-labeled-packing-boxes-5b057931.webp",
+        1600
+      ]
+    ],
+    "bytes": 165154,
+    "original_bytes": 487353
+  },
+  "blog/can-movers-pack-kitchen-northern-virginia/assets/haul-bros-packing-boxes-apartment.jpg": {
+    "optimized": "assets/optimized/haul-bros-packing-boxes-apartment-def2ee5f.webp",
+    "width": 1206,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-packing-boxes-apartment-def2ee5f-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-packing-boxes-apartment-def2ee5f-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-packing-boxes-apartment-def2ee5f.webp",
+        1206
+      ]
+    ],
+    "bytes": 110170,
+    "original_bytes": 352635
+  },
+  "blog/what-to-do-with-furniture-that-wont-fit/assets/haul-bros-boxes-warm-apartment.jpg": {
+    "optimized": "assets/optimized/haul-bros-packing-boxes-apartment-def2ee5f.webp",
+    "width": 1206,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-packing-boxes-apartment-def2ee5f-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-packing-boxes-apartment-def2ee5f-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-packing-boxes-apartment-def2ee5f.webp",
+        1206
+      ]
+    ],
+    "bytes": 110170,
+    "original_bytes": 352635
+  },
+  "blog/what-happens-after-paying-moving-deposit/assets/haul-bros-boxes-in-apartment.jpg": {
+    "optimized": "assets/optimized/haul-bros-packing-boxes-apartment-def2ee5f.webp",
+    "width": 1206,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-packing-boxes-apartment-def2ee5f-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-packing-boxes-apartment-def2ee5f-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-packing-boxes-apartment-def2ee5f.webp",
+        1206
+      ]
+    ],
+    "bytes": 110170,
+    "original_bytes": 352635
+  },
+  "blog/can-movers-pack-kitchen-northern-virginia/assets/haul-bros-packed-boxes-bright-apartment.jpg": {
+    "optimized": "assets/optimized/haul-bros-packed-boxes-bright-apartment-c5f40eb0.webp",
+    "width": 1600,
+    "height": 977,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-packed-boxes-bright-apartment-c5f40eb0-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-packed-boxes-bright-apartment-c5f40eb0-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-packed-boxes-bright-apartment-c5f40eb0.webp",
+        1600
+      ]
+    ],
+    "bytes": 124092,
+    "original_bytes": 332665
+  },
+  "blog/what-to-do-with-furniture-that-wont-fit/assets/haul-bros-boxes-bright-apartment.jpg": {
+    "optimized": "assets/optimized/haul-bros-packed-boxes-bright-apartment-c5f40eb0.webp",
+    "width": 1600,
+    "height": 977,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-packed-boxes-bright-apartment-c5f40eb0-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-packed-boxes-bright-apartment-c5f40eb0-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-packed-boxes-bright-apartment-c5f40eb0.webp",
+        1600
+      ]
+    ],
+    "bytes": 124092,
+    "original_bytes": 332665
+  },
+  "blog/what-happens-after-paying-moving-deposit/assets/haul-bros-boxes-bright-apartment.jpg": {
+    "optimized": "assets/optimized/haul-bros-packed-boxes-bright-apartment-c5f40eb0.webp",
+    "width": 1600,
+    "height": 977,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-packed-boxes-bright-apartment-c5f40eb0-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-packed-boxes-bright-apartment-c5f40eb0-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-packed-boxes-bright-apartment-c5f40eb0.webp",
+        1600
+      ]
+    ],
+    "bytes": 124092,
+    "original_bytes": 332665
+  },
+  "blog/how-much-do-movers-cost-fairfax-county-va/assets/haul-bros-box-stack.png": {
+    "optimized": "assets/optimized/haul-bros-box-stack-029f423a.webp",
+    "width": 1201,
+    "height": 1309,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-box-stack-029f423a-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-box-stack-029f423a-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-box-stack-029f423a.webp",
+        1201
+      ]
+    ],
+    "bytes": 191616,
+    "original_bytes": 2292939
+  },
+  "blog/how-much-do-movers-cost-fairfax-county-va/assets/haul-bros-moving-day-pose.png": {
+    "optimized": "assets/optimized/haul-bros-moving-day-pose-392f7f24.webp",
+    "width": 946,
+    "height": 1663,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-day-pose-392f7f24-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-pose-392f7f24.webp",
+        946
+      ]
+    ],
+    "bytes": 71964,
+    "original_bytes": 1711696
+  },
+  "blog/reserve-elevator-moving-day-northern-virginia/assets/protected-furniture-apartment-move.jpg": {
+    "optimized": "assets/optimized/protected-furniture-apartment-move-53bff40a.webp",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/protected-furniture-apartment-move-53bff40a-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/protected-furniture-apartment-move-53bff40a-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/protected-furniture-apartment-move-53bff40a.webp",
+        1200
+      ]
+    ],
+    "bytes": 243428,
+    "original_bytes": 543431
+  },
+  "blog/new-home-not-ready-moving-day-storage-options/assets/protected-furniture-before-storage.jpg": {
+    "optimized": "assets/optimized/protected-furniture-apartment-move-53bff40a.webp",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/protected-furniture-apartment-move-53bff40a-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/protected-furniture-apartment-move-53bff40a-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/protected-furniture-apartment-move-53bff40a.webp",
+        1200
+      ]
+    ],
+    "bytes": 243428,
+    "original_bytes": 543431
+  },
+  "blog/winter-moving-northern-virginia/assets/haul-bros-stair-moving.png": {
+    "optimized": "assets/optimized/haul-bros-stair-moving-bfe7d99a.webp",
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-stair-moving-bfe7d99a-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-stair-moving-bfe7d99a-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-stair-moving-bfe7d99a.webp",
+        1536
+      ]
+    ],
+    "bytes": 133244,
+    "original_bytes": 2321850
+  },
+  "blog/apartment-moving-northern-virginia/assets/apartment-movers-northern-virginia.png": {
+    "optimized": "assets/optimized/haul-bros-stair-moving-bfe7d99a.webp",
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-stair-moving-bfe7d99a-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-stair-moving-bfe7d99a-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-stair-moving-bfe7d99a.webp",
+        1536
+      ]
+    ],
+    "bytes": 133244,
+    "original_bytes": 2321850
+  },
+  "blog/winter-moving-northern-virginia/assets/haul-bros-packed-boxes.png": {
+    "optimized": "assets/optimized/haul-bros-packed-boxes-31b73a21.webp",
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-packed-boxes-31b73a21-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-packed-boxes-31b73a21-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-packed-boxes-31b73a21.webp",
+        1254
+      ]
+    ],
+    "bytes": 139182,
+    "original_bytes": 2041294
+  },
+  "blog/moving-to-woodbridge-va-guide/assets/haul-bros-packed-moving-boxes.png": {
+    "optimized": "assets/optimized/haul-bros-packed-boxes-31b73a21.webp",
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-packed-boxes-31b73a21-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-packed-boxes-31b73a21-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-packed-boxes-31b73a21.webp",
+        1254
+      ]
+    ],
+    "bytes": 139182,
+    "original_bytes": 2041294
+  },
+  "blog/packing-services-northern-virginia/assets/haul-bros-packed-storage-boxes.png": {
+    "optimized": "assets/optimized/haul-bros-packed-boxes-31b73a21.webp",
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-packed-boxes-31b73a21-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-packed-boxes-31b73a21-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-packed-boxes-31b73a21.webp",
+        1254
+      ]
+    ],
+    "bytes": 139182,
+    "original_bytes": 2041294
+  },
+  "blog/best-moving-company-fairfax-va/assets/best-moving-company-fairfax-va.png": {
+    "optimized": "assets/optimized/best-moving-company-fairfax-va-36a319a2.webp",
+    "width": 1100,
+    "height": 1429,
+    "variants": [
+      [
+        "assets/optimized/best-moving-company-fairfax-va-36a319a2-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/best-moving-company-fairfax-va-36a319a2.webp",
+        1100
+      ]
+    ],
+    "bytes": 233664,
+    "original_bytes": 2539176
+  },
+  "blog/best-moving-company-fairfax-va/assets/fairfax-old-town.png": {
+    "optimized": "assets/optimized/fairfax-old-town-220d9e82.webp",
+    "width": 1920,
+    "height": 1290,
+    "variants": [
+      [
+        "assets/optimized/fairfax-old-town-220d9e82-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/fairfax-old-town-220d9e82-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/fairfax-old-town-220d9e82.webp",
+        1920
+      ]
+    ],
+    "bytes": 223844,
+    "original_bytes": 4582184
+  },
+  "blog/moving-to-gainesville-va-guide/assets/moving-to-gainesville-va-guide.png": {
+    "optimized": "assets/optimized/moving-to-gainesville-va-guide-422a18e5.webp",
+    "width": 1086,
+    "height": 1448,
+    "variants": [
+      [
+        "assets/optimized/moving-to-gainesville-va-guide-422a18e5-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/moving-to-gainesville-va-guide-422a18e5.webp",
+        1086
+      ]
+    ],
+    "bytes": 174908,
+    "original_bytes": 2307331
+  },
+  "blog/townhouse-moving-northern-virginia/assets/haul-bros-dog-packed-boxes.png": {
+    "optimized": "assets/optimized/moving-to-gainesville-va-guide-422a18e5.webp",
+    "width": 1086,
+    "height": 1448,
+    "variants": [
+      [
+        "assets/optimized/moving-to-gainesville-va-guide-422a18e5-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/moving-to-gainesville-va-guide-422a18e5.webp",
+        1086
+      ]
+    ],
+    "bytes": 174908,
+    "original_bytes": 2307331
+  },
+  "blog/northern-virginia-interstate-movers-packing-storage/assets/haul-bros-moving-crew.jpg": {
+    "optimized": "assets/optimized/haul-bros-moving-crew-71f67fc4.webp",
+    "width": 912,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-crew-71f67fc4-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-crew-71f67fc4.webp",
+        912
+      ]
+    ],
+    "bytes": 59524,
+    "original_bytes": 247692
+  },
+  "blog/moving-during-home-renovation-northern-virginia/assets/renovation-moving-crew.jpg": {
+    "optimized": "assets/optimized/haul-bros-moving-crew-71f67fc4.webp",
+    "width": 912,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-crew-71f67fc4-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-crew-71f67fc4.webp",
+        912
+      ]
+    ],
+    "bytes": 59524,
+    "original_bytes": 247692
+  },
+  "blog/moving-large-house-northern-virginia-2027/assets/moving-crew-near-exit.jpg": {
+    "optimized": "assets/optimized/haul-bros-moving-crew-71f67fc4.webp",
+    "width": 912,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-crew-71f67fc4-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-crew-71f67fc4.webp",
+        912
+      ]
+    ],
+    "bytes": 59524,
+    "original_bytes": 247692
+  },
+  "blog/northern-virginia-interstate-movers-packing-storage/assets/haul-bros-furniture-assembly.jpg": {
+    "optimized": "assets/optimized/haul-bros-furniture-assembly-7f31b19d.webp",
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-furniture-assembly-7f31b19d-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-furniture-assembly-7f31b19d-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-furniture-assembly-7f31b19d.webp",
+        1600
+      ]
+    ],
+    "bytes": 138874,
+    "original_bytes": 527289
+  },
+  "blog/move-everything-or-use-storage-between-homes/assets/haul-bros-moving-team.jpg": {
+    "optimized": "assets/optimized/haul-bros-moving-team-480c7cc7.webp",
+    "width": 1145,
+    "height": 1373,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-team-480c7cc7-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-team-480c7cc7-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-team-480c7cc7.webp",
+        1145
+      ]
+    ],
+    "bytes": 307596,
+    "original_bytes": 612935
+  },
+  "blog/moving-to-fredericksburg-va-2027-guide/assets/haul-bros-moving-team.jpg": {
+    "optimized": "assets/optimized/haul-bros-moving-team-480c7cc7.webp",
+    "width": 1145,
+    "height": 1373,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-team-480c7cc7-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-team-480c7cc7-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-team-480c7cc7.webp",
+        1145
+      ]
+    ],
+    "bytes": 307596,
+    "original_bytes": 612935
+  },
+  "blog/moving-to-manassas-va-2027-guide/assets/haul-bros-moving-team.jpg": {
+    "optimized": "assets/optimized/haul-bros-moving-team-480c7cc7.webp",
+    "width": 1145,
+    "height": 1373,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-team-480c7cc7-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-team-480c7cc7-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-team-480c7cc7.webp",
+        1145
+      ]
+    ],
+    "bytes": 307596,
+    "original_bytes": 612935
+  },
+  "blog/move-everything-or-use-storage-between-homes/assets/haul-bros-mover-storage-facility.jpg": {
+    "optimized": "assets/optimized/haul-bros-mover-storage-facility-61c5b50d.webp",
+    "width": 1086,
+    "height": 1448,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-mover-storage-facility-61c5b50d-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-mover-storage-facility-61c5b50d.webp",
+        1086
+      ]
+    ],
+    "bytes": 217904,
+    "original_bytes": 484303
+  },
+  "blog/move-everything-or-use-storage-between-homes/assets/haul-bros-truck-residential-move.jpg": {
+    "optimized": "assets/optimized/haul-bros-truck-residential-move-3abe6926.webp",
+    "width": 1152,
+    "height": 1536,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-truck-residential-move-3abe6926-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-truck-residential-move-3abe6926-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-truck-residential-move-3abe6926.webp",
+        1152
+      ]
+    ],
+    "bytes": 316958,
+    "original_bytes": 587187
+  },
+  "blog/moving-to-springfield-va-guide/assets/haul-bros-springfield-boxes.png": {
+    "optimized": "assets/optimized/haul-bros-springfield-boxes-e848edd7.webp",
+    "width": 1149,
+    "height": 1368,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-springfield-boxes-e848edd7-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-springfield-boxes-e848edd7-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-springfield-boxes-e848edd7.webp",
+        1149
+      ]
+    ],
+    "bytes": 133534,
+    "original_bytes": 2217125
+  },
+  "blog/senior-moving-services-northern-virginia/assets/senior-moving-services-northern-virginia.png": {
+    "optimized": "assets/optimized/senior-moving-services-northern-virginia-229ab92a.webp",
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      [
+        "assets/optimized/senior-moving-services-northern-virginia-229ab92a-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/senior-moving-services-northern-virginia-229ab92a-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/senior-moving-services-northern-virginia-229ab92a.webp",
+        1536
+      ]
+    ],
+    "bytes": 218204,
+    "original_bytes": 2513737
+  },
+  "blog/moving-to-woodbridge-va-guide/assets/haul-bros-team-by-truck.png": {
+    "optimized": "assets/optimized/haul-bros-team-by-truck-1c25f844.webp",
+    "width": 1089,
+    "height": 1444,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-team-by-truck-1c25f844-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-team-by-truck-1c25f844.webp",
+        1089
+      ]
+    ],
+    "bytes": 185312,
+    "original_bytes": 2283728
+  },
+  "blog/moving-to-woodbridge-va-guide/assets/haul-bros-happy-customer.jpg": {
+    "optimized": "assets/optimized/haul-bros-happy-customer-3b4c398b.webp",
+    "width": 1093,
+    "height": 1920,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-happy-customer-3b4c398b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-happy-customer-3b4c398b.webp",
+        1093
+      ]
+    ],
+    "bytes": 156920,
+    "original_bytes": 306850
+  },
+  "blog/best-moving-company-manassas-va/assets/haul-bros-cozy-moving-day.png": {
+    "optimized": "assets/optimized/haul-bros-cozy-moving-day-a07320fa.webp",
+    "width": 1402,
+    "height": 1122,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-cozy-moving-day-a07320fa-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-cozy-moving-day-a07320fa-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-cozy-moving-day-a07320fa.webp",
+        1402
+      ]
+    ],
+    "bytes": 157960,
+    "original_bytes": 2404795
+  },
+  "blog/best-moving-company-manassas-va/assets/best-moving-company-manassas-va.png": {
+    "optimized": "assets/optimized/best-moving-company-manassas-va-ccb9b543.webp",
+    "width": 1451,
+    "height": 1084,
+    "variants": [
+      [
+        "assets/optimized/best-moving-company-manassas-va-ccb9b543-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/best-moving-company-manassas-va-ccb9b543-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/best-moving-company-manassas-va-ccb9b543.webp",
+        1451
+      ]
+    ],
+    "bytes": 129142,
+    "original_bytes": 2198378
+  },
+  "blog/best-affordable-reliable-movers-woodbridge-va/assets/haul-bros-woodbridge-moving-boxes.png": {
+    "optimized": "assets/optimized/haul-bros-woodbridge-moving-boxes-b11c1b36.webp",
+    "width": 930,
+    "height": 1236,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-woodbridge-moving-boxes-b11c1b36-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-woodbridge-moving-boxes-b11c1b36.webp",
+        930
+      ]
+    ],
+    "bytes": 129790,
+    "original_bytes": 2046766
+  },
+  "blog/woodbridge-to-ashburn-moving-cost/assets/haul-bros-ashburn-move.jpg": {
+    "optimized": "assets/optimized/haul-bros-ashburn-move-cae11635.webp",
+    "width": 1098,
+    "height": 1920,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-ashburn-move-cae11635-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-ashburn-move-cae11635.webp",
+        1098
+      ]
+    ],
+    "bytes": 307618,
+    "original_bytes": 440623
+  },
+  "blog/moving-to-burke-va-guide/assets/haul-bros-moving-truck-highway.jpg": {
+    "optimized": "assets/optimized/haul-bros-moving-truck-highway-112534c8.webp",
+    "width": 1600,
+    "height": 1052,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-truck-highway-112534c8-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-truck-highway-112534c8-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-truck-highway-112534c8.webp",
+        1600
+      ]
+    ],
+    "bytes": 295754,
+    "original_bytes": 610593
+  },
+  "blog/moving-to-burke-va-guide/assets/haul-bros-furniture-assembly.jpg": {
+    "optimized": "assets/optimized/haul-bros-furniture-assembly-545f3c32.webp",
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-furniture-assembly-545f3c32-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-furniture-assembly-545f3c32-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-furniture-assembly-545f3c32.webp",
+        1600
+      ]
+    ],
+    "bytes": 139686,
+    "original_bytes": 441296
+  },
+  "blog/moving-to-burke-va-guide/assets/haul-bros-professional-packing.jpg": {
+    "optimized": "assets/optimized/haul-bros-professional-packing-256aa8d1.webp",
+    "width": 1600,
+    "height": 874,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-professional-packing-256aa8d1-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-professional-packing-256aa8d1-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-professional-packing-256aa8d1.webp",
+        1600
+      ]
+    ],
+    "bytes": 92186,
+    "original_bytes": 274111
+  },
+  "blog/best-places-to-live-in-northern-virginia/assets/haul-bros-city-moving-day.png": {
+    "optimized": "assets/optimized/haul-bros-city-moving-day-2ac78ac3.webp",
+    "width": 1082,
+    "height": 1454,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-city-moving-day-2ac78ac3-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-city-moving-day-2ac78ac3.webp",
+        1082
+      ]
+    ],
+    "bytes": 251804,
+    "original_bytes": 2743595
+  },
+  "blog/best-places-to-live-in-northern-virginia/assets/haul-bros-moving-day-cheer.png": {
+    "optimized": "assets/optimized/haul-bros-moving-day-cheer-ae8b1580.webp",
+    "width": 1117,
+    "height": 1408,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-day-cheer-ae8b1580-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-cheer-ae8b1580-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-cheer-ae8b1580.webp",
+        1117
+      ]
+    ],
+    "bytes": 121528,
+    "original_bytes": 2058651
+  },
+  "blog/best-places-to-live-in-northern-virginia/assets/haul-bros-truck-night-stop.png": {
+    "optimized": "assets/optimized/haul-bros-truck-night-stop-376e5669.webp",
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-truck-night-stop-376e5669-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-truck-night-stop-376e5669-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-truck-night-stop-376e5669.webp",
+        1448
+      ]
+    ],
+    "bytes": 196092,
+    "original_bytes": 2468121
+  },
+  "blog/moving-to-lorton-va-guide/assets/haul-bros-truck-royal-farms.png": {
+    "optimized": "assets/optimized/haul-bros-truck-night-stop-376e5669.webp",
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-truck-night-stop-376e5669-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-truck-night-stop-376e5669-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-truck-night-stop-376e5669.webp",
+        1448
+      ]
+    ],
+    "bytes": 196092,
+    "original_bytes": 2468121
+  },
+  "blog/long-distance-moving-northern-virginia/assets/long-distance-moving-northern-virginia.png": {
+    "optimized": "assets/optimized/long-distance-moving-northern-virginia-646dfffd.webp",
+    "width": 1523,
+    "height": 1032,
+    "variants": [
+      [
+        "assets/optimized/long-distance-moving-northern-virginia-646dfffd-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/long-distance-moving-northern-virginia-646dfffd-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/long-distance-moving-northern-virginia-646dfffd.webp",
+        1523
+      ]
+    ],
+    "bytes": 249820,
+    "original_bytes": 2634400
+  },
+  "blog/long-distance-moving-northern-virginia/assets/haul-bros-long-distance-loading.png": {
+    "optimized": "assets/optimized/haul-bros-long-distance-loading-2f73d664.webp",
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-long-distance-loading-2f73d664-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-long-distance-loading-2f73d664-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-long-distance-loading-2f73d664.webp",
+        1536
+      ]
+    ],
+    "bytes": 269430,
+    "original_bytes": 2677188
+  },
+  "blog/affordable-movers-lorton-va/assets/haul-bros-logo.jpg": {
+    "optimized": "assets/optimized/haul-bros-logo-e26c305e.webp",
+    "width": 1367,
+    "height": 1150,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-logo-e26c305e-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-logo-e26c305e-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-logo-e26c305e.webp",
+        1367
+      ]
+    ],
+    "bytes": 80384,
+    "original_bytes": 150739
+  },
+  "blog/moving-to-fredericksburg-va-guide/assets/haul-bros-logo.jpg": {
+    "optimized": "assets/optimized/haul-bros-logo-e26c305e.webp",
+    "width": 1367,
+    "height": 1150,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-logo-e26c305e-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-logo-e26c305e-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-logo-e26c305e.webp",
+        1367
+      ]
+    ],
+    "bytes": 80384,
+    "original_bytes": 150739
+  },
+  "blog/top-rated-moving-company-virginia/assets/haul-bros-logo.jpg": {
+    "optimized": "assets/optimized/haul-bros-logo-e26c305e.webp",
+    "width": 1367,
+    "height": 1150,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-logo-e26c305e-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-logo-e26c305e-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-logo-e26c305e.webp",
+        1367
+      ]
+    ],
+    "bytes": 80384,
+    "original_bytes": 150739
+  },
+  "blog/affordable-movers-lorton-va/assets/haul-bros-moving-day.png": {
+    "optimized": "assets/optimized/haul-bros-moving-day-6ea3b0c3.webp",
+    "width": 1079,
+    "height": 1457,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-day-6ea3b0c3-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-6ea3b0c3.webp",
+        1079
+      ]
+    ],
+    "bytes": 140406,
+    "original_bytes": 2037235
+  },
+  "blog/moving-to-fredericksburg-va-2027-guide/assets/haul-bros-truck-night-canopy.jpg": {
+    "optimized": "assets/optimized/haul-bros-truck-night-canopy-193d849b.webp",
+    "width": 977,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-truck-night-canopy-193d849b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-truck-night-canopy-193d849b.webp",
+        977
+      ]
+    ],
+    "bytes": 208668,
+    "original_bytes": 418485
+  },
+  "blog/moving-to-fredericksburg-va-2027-guide/assets/haul-bros-fleet-team-sunset.jpg": {
+    "optimized": "assets/optimized/haul-bros-fleet-team-sunset-dc7ea761.webp",
+    "width": 1600,
+    "height": 901,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-fleet-team-sunset-dc7ea761-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-fleet-team-sunset-dc7ea761-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-fleet-team-sunset-dc7ea761.webp",
+        1600
+      ]
+    ],
+    "bytes": 229028,
+    "original_bytes": 472855
+  },
+  "blog/what-movers-cannot-transport/assets/haul-bros-fleet-team-sunset.jpg": {
+    "optimized": "assets/optimized/haul-bros-fleet-team-sunset-dc7ea761.webp",
+    "width": 1600,
+    "height": 901,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-fleet-team-sunset-dc7ea761-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-fleet-team-sunset-dc7ea761-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-fleet-team-sunset-dc7ea761.webp",
+        1600
+      ]
+    ],
+    "bytes": 229028,
+    "original_bytes": 472855
+  },
+  "blog/moving-to-manassas-va-2027-guide/assets/haul-bros-fleet-team-sunset.jpg": {
+    "optimized": "assets/optimized/haul-bros-fleet-team-sunset-dc7ea761.webp",
+    "width": 1600,
+    "height": 901,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-fleet-team-sunset-dc7ea761-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-fleet-team-sunset-dc7ea761-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-fleet-team-sunset-dc7ea761.webp",
+        1600
+      ]
+    ],
+    "bytes": 229028,
+    "original_bytes": 472855
+  },
+  "blog/same-day-delivery-long-distance-move/assets/haul-bros-warehouse-team.jpg": {
+    "optimized": "assets/optimized/haul-bros-fleet-team-sunset-dc7ea761.webp",
+    "width": 1600,
+    "height": 901,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-fleet-team-sunset-dc7ea761-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-fleet-team-sunset-dc7ea761-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-fleet-team-sunset-dc7ea761.webp",
+        1600
+      ]
+    ],
+    "bytes": 229028,
+    "original_bytes": 472855
+  },
+  "blog/moving-to-fredericksburg-va-2027-guide/assets/haul-bros-truck-royal-farms.jpg": {
+    "optimized": "assets/optimized/haul-bros-truck-royal-farms-346be035.webp",
+    "width": 1448,
+    "height": 1086,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-truck-royal-farms-346be035-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-truck-royal-farms-346be035-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-truck-royal-farms-346be035.webp",
+        1448
+      ]
+    ],
+    "bytes": 198946,
+    "original_bytes": 440204
+  },
+  "blog/moving-to-lorton-va-guide/assets/moving-to-lorton-va-guide.png": {
+    "optimized": "assets/optimized/moving-to-lorton-va-guide-70f32da8.webp",
+    "width": 1920,
+    "height": 1045,
+    "variants": [
+      [
+        "assets/optimized/moving-to-lorton-va-guide-70f32da8-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/moving-to-lorton-va-guide-70f32da8-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/moving-to-lorton-va-guide-70f32da8.webp",
+        1920
+      ]
+    ],
+    "bytes": 381994,
+    "original_bytes": 6751761
+  },
+  "blog/first-30-days-in-a-new-city-woodbridge-va/assets/haulbros-truck.jpg": {
+    "optimized": "assets/optimized/haulbros-truck-b8c85d0b.webp",
+    "width": 1290,
+    "height": 934,
+    "variants": [
+      [
+        "assets/optimized/haulbros-truck-b8c85d0b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haulbros-truck-b8c85d0b-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haulbros-truck-b8c85d0b.webp",
+        1290
+      ]
+    ],
+    "bytes": 189470,
+    "original_bytes": 365024
+  },
+  "blog/moving-to-vienna-va-guide/assets/moving-to-vienna-va-guide.png": {
+    "optimized": "assets/optimized/moving-to-vienna-va-guide-4a40910e.webp",
+    "width": 1586,
+    "height": 864,
+    "variants": [
+      [
+        "assets/optimized/moving-to-vienna-va-guide-4a40910e-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/moving-to-vienna-va-guide-4a40910e-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/moving-to-vienna-va-guide-4a40910e.webp",
+        1586
+      ]
+    ],
+    "bytes": 193552,
+    "original_bytes": 2585972
+  },
+  "blog/what-movers-cannot-transport/assets/haul-bros-packed-boxes-apartment.jpg": {
+    "optimized": "assets/optimized/haul-bros-packed-boxes-apartment-2ed20138.webp",
+    "width": 1600,
+    "height": 977,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-packed-boxes-apartment-2ed20138-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-packed-boxes-apartment-2ed20138-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-packed-boxes-apartment-2ed20138.webp",
+        1600
+      ]
+    ],
+    "bytes": 120412,
+    "original_bytes": 309306
+  },
+  "blog/moving-to-manassas-va-2027-guide/assets/haul-bros-boxes-bright-apartment.jpg": {
+    "optimized": "assets/optimized/haul-bros-packed-boxes-apartment-2ed20138.webp",
+    "width": 1600,
+    "height": 977,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-packed-boxes-apartment-2ed20138-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-packed-boxes-apartment-2ed20138-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-packed-boxes-apartment-2ed20138.webp",
+        1600
+      ]
+    ],
+    "bytes": 120412,
+    "original_bytes": 309306
+  },
+  "blog/what-movers-cannot-transport/assets/haul-bros-boxes-storage-room.jpg": {
+    "optimized": "assets/optimized/haul-bros-boxes-storage-room-29161b81.webp",
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-boxes-storage-room-29161b81-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-boxes-storage-room-29161b81-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-boxes-storage-room-29161b81.webp",
+        1254
+      ]
+    ],
+    "bytes": 134656,
+    "original_bytes": 362451
+  },
+  "blog/moving-large-fragile-items-northern-virginia/assets/wrapped-large-item-moving.jpg": {
+    "optimized": "assets/optimized/wrapped-large-item-moving-ca4ca956.webp",
+    "width": 933,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/wrapped-large-item-moving-ca4ca956-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/wrapped-large-item-moving-ca4ca956.webp",
+        933
+      ]
+    ],
+    "bytes": 255148,
+    "original_bytes": 605420
+  },
+  "blog/moving-large-fragile-items-northern-virginia/assets/large-item-floor-protection.jpg": {
+    "optimized": "assets/optimized/large-item-floor-protection-a55e3652.webp",
+    "width": 919,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/large-item-floor-protection-a55e3652-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/large-item-floor-protection-a55e3652.webp",
+        919
+      ]
+    ],
+    "bytes": 55172,
+    "original_bytes": 269516
+  },
+  "blog/moving-large-house-northern-virginia-2027/assets/protecting-large-furniture.jpg": {
+    "optimized": "assets/optimized/large-item-floor-protection-a55e3652.webp",
+    "width": 919,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/large-item-floor-protection-a55e3652-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/large-item-floor-protection-a55e3652.webp",
+        919
+      ]
+    ],
+    "bytes": 55172,
+    "original_bytes": 269516
+  },
+  "blog/moving-large-fragile-items-northern-virginia/assets/fragile-item-blanket-wrapping.jpg": {
+    "optimized": "assets/optimized/fragile-item-blanket-wrapping-089b7e69.webp",
+    "width": 903,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/fragile-item-blanket-wrapping-089b7e69-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/fragile-item-blanket-wrapping-089b7e69.webp",
+        903
+      ]
+    ],
+    "bytes": 80000,
+    "original_bytes": 307659
+  },
+  "blog/moving-to-manassas-va-2027-guide/assets/haul-bros-boxes-warm-apartment.jpg": {
+    "optimized": "assets/optimized/haul-bros-boxes-warm-apartment-ed7d4756.webp",
+    "width": 1089,
+    "height": 1444,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-boxes-warm-apartment-ed7d4756-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-boxes-warm-apartment-ed7d4756.webp",
+        1089
+      ]
+    ],
+    "bytes": 105204,
+    "original_bytes": 320802
+  },
+  "blog/affordable-reliable-movers-fairfax-county-va/assets/haul-bros-truck-night-canopy.png": {
+    "optimized": "assets/optimized/haul-bros-truck-night-canopy-0588d50a.webp",
+    "width": 980,
+    "height": 1604,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-truck-night-canopy-0588d50a-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-truck-night-canopy-0588d50a.webp",
+        980
+      ]
+    ],
+    "bytes": 234300,
+    "original_bytes": 2661101
+  },
+  "blog/affordable-reliable-movers-fairfax-county-va/assets/haul-bros-floor-protection.png": {
+    "optimized": "assets/optimized/haul-bros-floor-protection-1dcabb2b.webp",
+    "width": 957,
+    "height": 1644,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-floor-protection-1dcabb2b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-floor-protection-1dcabb2b.webp",
+        957
+      ]
+    ],
+    "bytes": 131514,
+    "original_bytes": 2180294
+  },
+  "blog/affordable-reliable-movers-fairfax-county-va/assets/affordable-reliable-movers-fairfax-county-va.png": {
+    "optimized": "assets/optimized/affordable-reliable-movers-fairfax-county-va-6afe105c.webp",
+    "width": 973,
+    "height": 1616,
+    "variants": [
+      [
+        "assets/optimized/affordable-reliable-movers-fairfax-county-va-6afe105c-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/affordable-reliable-movers-fairfax-county-va-6afe105c.webp",
+        973
+      ]
+    ],
+    "bytes": 479142,
+    "original_bytes": 3706431
+  },
+  "blog/reliable-moving-companies-near-me-northern-virginia/assets/haul-bros-customer-consult.jpg": {
+    "optimized": "assets/optimized/haul-bros-customer-consult-96375988.webp",
+    "width": 1097,
+    "height": 1920,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-customer-consult-96375988-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-customer-consult-96375988.webp",
+        1097
+      ]
+    ],
+    "bytes": 295412,
+    "original_bytes": 440851
+  },
+  "blog/moving-during-home-renovation-northern-virginia/assets/renovation-moving-protected-furniture.jpg": {
+    "optimized": "assets/optimized/renovation-moving-protected-furniture-7c3a72c4.webp",
+    "width": 902,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/renovation-moving-protected-furniture-7c3a72c4-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/renovation-moving-protected-furniture-7c3a72c4.webp",
+        902
+      ]
+    ],
+    "bytes": 42340,
+    "original_bytes": 200687
+  },
+  "blog/moving-large-house-northern-virginia-2027/assets/moving-furniture-through-hallway.jpg": {
+    "optimized": "assets/optimized/renovation-moving-protected-furniture-7c3a72c4.webp",
+    "width": 902,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/renovation-moving-protected-furniture-7c3a72c4-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/renovation-moving-protected-furniture-7c3a72c4.webp",
+        902
+      ]
+    ],
+    "bytes": 42340,
+    "original_bytes": 200687
+  },
+  "blog/moving-during-home-renovation-northern-virginia/assets/renovation-moving-truck.jpg": {
+    "optimized": "assets/optimized/renovation-moving-truck-8f07819e.webp",
+    "width": 926,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/renovation-moving-truck-8f07819e-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/renovation-moving-truck-8f07819e.webp",
+        926
+      ]
+    ],
+    "bytes": 133242,
+    "original_bytes": 398259
+  },
+  "blog/moving-large-house-northern-virginia-2027/assets/moving-and-storage-truck.jpg": {
+    "optimized": "assets/optimized/moving-and-storage-truck-fab71d0d.webp",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/moving-and-storage-truck-fab71d0d-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/moving-and-storage-truck-fab71d0d-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/moving-and-storage-truck-fab71d0d.webp",
+        1200
+      ]
+    ],
+    "bytes": 392018,
+    "original_bytes": 857085
+  },
+  "blog/moving-after-buying-home-northern-virginia-2027/assets/haul-bros-moving-and-storage-truck.jpg": {
+    "optimized": "assets/optimized/moving-and-storage-truck-fab71d0d.webp",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/moving-and-storage-truck-fab71d0d-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/moving-and-storage-truck-fab71d0d-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/moving-and-storage-truck-fab71d0d.webp",
+        1200
+      ]
+    ],
+    "bytes": 392018,
+    "original_bytes": 857085
+  },
+  "blog/moving-large-house-northern-virginia-2027/assets/haul-bros-moving-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-moving-truck-f0dcc7fd.webp",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-truck-f0dcc7fd-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-truck-f0dcc7fd-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-truck-f0dcc7fd.webp",
+        1200
+      ]
+    ],
+    "bytes": 209470,
+    "original_bytes": 625813
+  },
+  "blog/moving-after-buying-home-northern-virginia-2027/assets/haul-bros-moving-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-moving-truck-f0dcc7fd.webp",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-truck-f0dcc7fd-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-truck-f0dcc7fd-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-truck-f0dcc7fd.webp",
+        1200
+      ]
+    ],
+    "bytes": 209470,
+    "original_bytes": 625813
+  },
+  "blog/moving-to-fredericksburg-va-guide/assets/haul-bros-happy-couple.jpg": {
+    "optimized": "assets/optimized/haul-bros-happy-couple-25339d4a.webp",
+    "width": 1290,
+    "height": 1472,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-happy-couple-25339d4a-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-happy-couple-25339d4a-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-happy-couple-25339d4a.webp",
+        1290
+      ]
+    ],
+    "bytes": 215950,
+    "original_bytes": 274380
+  },
+  "blog/moving-to-stafford-va-guide/assets/haul-bros-happy-couple.jpg": {
+    "optimized": "assets/optimized/haul-bros-happy-couple-25339d4a.webp",
+    "width": 1290,
+    "height": 1472,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-happy-couple-25339d4a-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-happy-couple-25339d4a-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-happy-couple-25339d4a.webp",
+        1290
+      ]
+    ],
+    "bytes": 215950,
+    "original_bytes": 274380
+  },
+  "blog/best-moving-companies-northern-virginia/assets/haul-bros-woodbridge-night-route.png": {
+    "optimized": "assets/optimized/haul-bros-woodbridge-night-route-f23e7e2b.webp",
+    "width": 1261,
+    "height": 1247,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-woodbridge-night-route-f23e7e2b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-woodbridge-night-route-f23e7e2b-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-woodbridge-night-route-f23e7e2b.webp",
+        1261
+      ]
+    ],
+    "bytes": 107052,
+    "original_bytes": 1729932
+  },
+  "blog/best-moving-companies-northern-virginia/assets/haul-bros-residential-moving-truck.png": {
+    "optimized": "assets/optimized/haul-bros-residential-moving-truck-a3b731c8.webp",
+    "width": 944,
+    "height": 1666,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-residential-moving-truck-a3b731c8-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-residential-moving-truck-a3b731c8.webp",
+        944
+      ]
+    ],
+    "bytes": 545354,
+    "original_bytes": 3887016
+  },
+  "blog/best-moving-companies-northern-virginia/assets/haul-bros-apartment-packing-boxes.png": {
+    "optimized": "assets/optimized/haul-bros-apartment-packing-boxes-9db967c4.webp",
+    "width": 952,
+    "height": 1236,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-apartment-packing-boxes-9db967c4-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-packing-boxes-9db967c4.webp",
+        952
+      ]
+    ],
+    "bytes": 118390,
+    "original_bytes": 2100261
+  },
+  "blog/affordable-movers-stafford-va/assets/haul-bros-moving-day.png": {
+    "optimized": "assets/optimized/haul-bros-moving-day-99b26551.webp",
+    "width": 1087,
+    "height": 1446,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-day-99b26551-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-99b26551.webp",
+        1087
+      ]
+    ],
+    "bytes": 67154,
+    "original_bytes": 1633598
+  },
+  "blog/moving-to-manassas-va-guide/assets/haul-bros-manassas-boxes.png": {
+    "optimized": "assets/optimized/haul-bros-manassas-boxes-ff937469.webp",
+    "width": 1076,
+    "height": 1462,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-manassas-boxes-ff937469-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-manassas-boxes-ff937469.webp",
+        1076
+      ]
+    ],
+    "bytes": 113428,
+    "original_bytes": 2055205
+  },
+  "blog/moving-to-manassas-va-guide/assets/moving-to-manassas-va-guide.png": {
+    "optimized": "assets/optimized/moving-to-manassas-va-guide-9c262ef8.webp",
+    "width": 1920,
+    "height": 1067,
+    "variants": [
+      [
+        "assets/optimized/moving-to-manassas-va-guide-9c262ef8-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/moving-to-manassas-va-guide-9c262ef8-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/moving-to-manassas-va-guide-9c262ef8.webp",
+        1920
+      ]
+    ],
+    "bytes": 353182,
+    "original_bytes": 6868602
+  },
+  "blog/moving-to-manassas-va-guide/assets/haul-bros-moving-day.png": {
+    "optimized": "assets/optimized/haul-bros-moving-day-09c9e206.webp",
+    "width": 1371,
+    "height": 1147,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-day-09c9e206-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-09c9e206-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-09c9e206.webp",
+        1371
+      ]
+    ],
+    "bytes": 129602,
+    "original_bytes": 2176990
+  },
+  "blog/best-long-distance-moving-company-northern-virginia/assets/long-distance-route.png": {
+    "optimized": "assets/optimized/long-distance-route-a201186c.webp",
+    "width": 1500,
+    "height": 1049,
+    "variants": [
+      [
+        "assets/optimized/long-distance-route-a201186c-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/long-distance-route-a201186c-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/long-distance-route-a201186c.webp",
+        1500
+      ]
+    ],
+    "bytes": 105496,
+    "original_bytes": 1770812
+  },
+  "blog/best-long-distance-moving-company-northern-virginia/assets/best-long-distance-moving-company-northern-virginia.png": {
+    "optimized": "assets/optimized/best-long-distance-moving-company-northern-virginia-04bdfe0a.webp",
+    "width": 1547,
+    "height": 1017,
+    "variants": [
+      [
+        "assets/optimized/best-long-distance-moving-company-northern-virginia-04bdfe0a-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/best-long-distance-moving-company-northern-virginia-04bdfe0a-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/best-long-distance-moving-company-northern-virginia-04bdfe0a.webp",
+        1547
+      ]
+    ],
+    "bytes": 327874,
+    "original_bytes": 3063656
+  },
+  "blog/same-day-delivery-long-distance-move/assets/haul-bros-wrapped-furniture.jpg": {
+    "optimized": "assets/optimized/haul-bros-wrapped-furniture-46a24297.webp",
+    "width": 1086,
+    "height": 1448,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-wrapped-furniture-46a24297-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-wrapped-furniture-46a24297.webp",
+        1086
+      ]
+    ],
+    "bytes": 184170,
+    "original_bytes": 434641
+  },
+  "blog/same-day-delivery-long-distance-move/assets/haul-bros-long-distance-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-long-distance-truck-3e38e968.webp",
+    "width": 1533,
+    "height": 1026,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-long-distance-truck-3e38e968-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-long-distance-truck-3e38e968-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-long-distance-truck-3e38e968.webp",
+        1533
+      ]
+    ],
+    "bytes": 325892,
+    "original_bytes": 608868
+  },
+  "blog/same-day-delivery-long-distance-move/assets/haul-bros-truck-warehouse.jpg": {
+    "optimized": "assets/optimized/haul-bros-truck-warehouse-8c28227a.webp",
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-truck-warehouse-8c28227a-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-truck-warehouse-8c28227a-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-truck-warehouse-8c28227a.webp",
+        1600
+      ]
+    ],
+    "bytes": 233200,
+    "original_bytes": 465551
+  },
+  "blog/movers-stop-at-storage-unit-during-move/assets/haul-bros-truck-multi-stop-move.jpg": {
+    "optimized": "assets/optimized/haul-bros-truck-multi-stop-move-c849e6ce.webp",
+    "width": 1190,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-truck-multi-stop-move-c849e6ce-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-truck-multi-stop-move-c849e6ce-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-truck-multi-stop-move-c849e6ce.webp",
+        1190
+      ]
+    ],
+    "bytes": 258116,
+    "original_bytes": 584778
+  },
+  "blog/movers-stop-at-storage-unit-during-move/assets/haul-bros-boxes-ready-for-storage-move.jpg": {
+    "optimized": "assets/optimized/haul-bros-boxes-ready-for-storage-move-1251c44b.webp",
+    "width": 1285,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-boxes-ready-for-storage-move-1251c44b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-boxes-ready-for-storage-move-1251c44b-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-boxes-ready-for-storage-move-1251c44b.webp",
+        1285
+      ]
+    ],
+    "bytes": 139298,
+    "original_bytes": 396500
+  },
+  "blog/movers-stop-at-storage-unit-during-move/assets/haul-bros-wardrobe-boxes-moving-plan.jpg": {
+    "optimized": "assets/optimized/haul-bros-wardrobe-boxes-moving-plan-a5e99426.webp",
+    "width": 1269,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-wardrobe-boxes-moving-plan-a5e99426-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-wardrobe-boxes-moving-plan-a5e99426-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-wardrobe-boxes-moving-plan-a5e99426.webp",
+        1269
+      ]
+    ],
+    "bytes": 128832,
+    "original_bytes": 387934
+  },
+  "blog/new-home-not-ready-moving-day-storage-options/assets/haul-bros-storage-crates-warehouse.jpg": {
+    "optimized": "assets/optimized/haul-bros-storage-crates-warehouse-0b6c3cdc.webp",
+    "width": 1600,
+    "height": 1019,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-storage-crates-warehouse-0b6c3cdc-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-storage-crates-warehouse-0b6c3cdc-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-storage-crates-warehouse-0b6c3cdc.webp",
+        1600
+      ]
+    ],
+    "bytes": 207394,
+    "original_bytes": 500356
+  },
+  "blog/new-home-not-ready-moving-day-storage-options/assets/haul-bros-truck-and-building.jpg": {
+    "optimized": "assets/optimized/haul-bros-truck-and-building-4eac099d.webp",
+    "width": 959,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-truck-and-building-4eac099d-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-truck-and-building-4eac099d.webp",
+        959
+      ]
+    ],
+    "bytes": 128590,
+    "original_bytes": 326865
+  },
+  "blog/affordable-movers-vienna-va/assets/haul-bros-moving-day.png": {
+    "optimized": "assets/optimized/haul-bros-moving-day-6bd0a9e9.webp",
+    "width": 1659,
+    "height": 948,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-day-6bd0a9e9-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-6bd0a9e9-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-6bd0a9e9.webp",
+        1659
+      ]
+    ],
+    "bytes": 176264,
+    "original_bytes": 2026685
+  },
+  "blog/apartment-to-house-move-northern-virginia-2027/assets/apartment-to-house-pet-planning.jpg": {
+    "optimized": "assets/optimized/apartment-to-house-pet-planning-450d5653.webp",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/apartment-to-house-pet-planning-450d5653-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/apartment-to-house-pet-planning-450d5653-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/apartment-to-house-pet-planning-450d5653.webp",
+        1200
+      ]
+    ],
+    "bytes": 174308,
+    "original_bytes": 543539
+  },
+  "blog/how-much-do-local-movers-cost-prince-william-county/assets/haul-bros-stop-sign.jpg": {
+    "optimized": "assets/optimized/haul-bros-stop-sign-bc7e42dd.webp",
+    "width": 1320,
+    "height": 1619,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-stop-sign-bc7e42dd-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-stop-sign-bc7e42dd-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-stop-sign-bc7e42dd.webp",
+        1320
+      ]
+    ],
+    "bytes": 89332,
+    "original_bytes": 153162
+  },
+  "blog/apartment-moving-northern-virginia/assets/haul-bros-apartment-packing.png": {
+    "optimized": "assets/optimized/haul-bros-apartment-packing-5d2c4478.webp",
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-apartment-packing-5d2c4478-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-packing-5d2c4478-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-packing-5d2c4478.webp",
+        1536
+      ]
+    ],
+    "bytes": 190472,
+    "original_bytes": 2392009
+  },
+  "blog/new-home-not-ready-on-moving-day/assets/haul-bros-fleet-team-sunset.jpg": {
+    "optimized": "assets/optimized/haul-bros-fleet-team-sunset-6addd1a6.webp",
+    "width": 1600,
+    "height": 901,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-fleet-team-sunset-6addd1a6-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-fleet-team-sunset-6addd1a6-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-fleet-team-sunset-6addd1a6.webp",
+        1600
+      ]
+    ],
+    "bytes": 229028,
+    "original_bytes": 472777
+  },
+  "blog/new-home-not-ready-on-moving-day/assets/haul-bros-moving-day-boxes.jpg": {
+    "optimized": "assets/optimized/haul-bros-moving-day-boxes-5c0f439d.webp",
+    "width": 1153,
+    "height": 1364,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-day-boxes-5c0f439d-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-boxes-5c0f439d-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-boxes-5c0f439d.webp",
+        1153
+      ]
+    ],
+    "bytes": 219114,
+    "original_bytes": 492756
+  },
+  "blog/new-home-not-ready-on-moving-day/assets/haul-bros-protected-furniture.jpg": {
+    "optimized": "assets/optimized/haul-bros-protected-furniture-374cb666.webp",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-protected-furniture-374cb666-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-protected-furniture-374cb666-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-protected-furniture-374cb666.webp",
+        1200
+      ]
+    ],
+    "bytes": 244348,
+    "original_bytes": 512469
+  },
+  "blog/packing-services-northern-virginia/assets/haul-bros-apartment-packing-boxes.png": {
+    "optimized": "assets/optimized/haul-bros-apartment-packing-boxes-6d7877a5.webp",
+    "width": 1605,
+    "height": 980,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-apartment-packing-boxes-6d7877a5-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-packing-boxes-6d7877a5-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-packing-boxes-6d7877a5.webp",
+        1605
+      ]
+    ],
+    "bytes": 134918,
+    "original_bytes": 1940776
+  },
+  "blog/packing-services-northern-virginia/assets/professional-packing-services-northern-virginia.png": {
+    "optimized": "assets/optimized/professional-packing-services-northern-virginia-2c29c581.webp",
+    "width": 1605,
+    "height": 980,
+    "variants": [
+      [
+        "assets/optimized/professional-packing-services-northern-virginia-2c29c581-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/professional-packing-services-northern-virginia-2c29c581-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/professional-packing-services-northern-virginia-2c29c581.webp",
+        1605
+      ]
+    ],
+    "bytes": 177056,
+    "original_bytes": 2247093
+  },
+  "blog/how-to-choose-long-distance-moving-company/assets/haul-bros-floor-protection.jpg": {
+    "optimized": "assets/optimized/haul-bros-floor-protection-5d4689c9.webp",
+    "width": 940,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-floor-protection-5d4689c9-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-floor-protection-5d4689c9.webp",
+        940
+      ]
+    ],
+    "bytes": 100350,
+    "original_bytes": 284957
+  },
+  "blog/how-to-choose-long-distance-moving-company/assets/haul-bros-long-distance-route.jpg": {
+    "optimized": "assets/optimized/haul-bros-long-distance-route-1dd515bd.webp",
+    "width": 1600,
+    "height": 1119,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-long-distance-route-1dd515bd-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-long-distance-route-1dd515bd-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-long-distance-route-1dd515bd.webp",
+        1600
+      ]
+    ],
+    "bytes": 103002,
+    "original_bytes": 335683
+  },
+  "blog/how-to-choose-long-distance-moving-company/assets/haul-bros-truck-apartment.jpg": {
+    "optimized": "assets/optimized/haul-bros-truck-apartment-9e35a3ee.webp",
+    "width": 1600,
+    "height": 1194,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-truck-apartment-9e35a3ee-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-truck-apartment-9e35a3ee-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-truck-apartment-9e35a3ee.webp",
+        1600
+      ]
+    ],
+    "bytes": 229428,
+    "original_bytes": 528852
+  },
+  "blog/moving-with-pets-northern-virginia/assets/moving-day-pet-planning.jpg": {
+    "optimized": "assets/optimized/moving-day-pet-planning-b93f4f96.webp",
+    "width": 1600,
+    "height": 1119,
+    "variants": [
+      [
+        "assets/optimized/moving-day-pet-planning-b93f4f96-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/moving-day-pet-planning-b93f4f96-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/moving-day-pet-planning-b93f4f96.webp",
+        1600
+      ]
+    ],
+    "bytes": 151070,
+    "original_bytes": 476045
+  },
+  "blog/moving-with-pets-northern-virginia/assets/moving-with-pets-cat.jpg": {
+    "optimized": "assets/optimized/moving-with-pets-cat-6a257643.webp",
+    "width": 1600,
+    "height": 1119,
+    "variants": [
+      [
+        "assets/optimized/moving-with-pets-cat-6a257643-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/moving-with-pets-cat-6a257643-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/moving-with-pets-cat-6a257643.webp",
+        1600
+      ]
+    ],
+    "bytes": 159554,
+    "original_bytes": 510529
+  },
+  "blog/moving-with-pets-northern-virginia/assets/pet-friendly-moving-dog.jpg": {
+    "optimized": "assets/optimized/pet-friendly-moving-dog-66b15f98.webp",
+    "width": 1600,
+    "height": 1119,
+    "variants": [
+      [
+        "assets/optimized/pet-friendly-moving-dog-66b15f98-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/pet-friendly-moving-dog-66b15f98-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/pet-friendly-moving-dog-66b15f98.webp",
+        1600
+      ]
+    ],
+    "bytes": 144224,
+    "original_bytes": 459594
+  },
+  "blog/affordable-movers-woodbridge-va/assets/haul-bros-moving-day-with-dog.png": {
+    "optimized": "assets/optimized/haul-bros-moving-day-with-dog-18cfb0a0.webp",
+    "width": 1156,
+    "height": 1360,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-day-with-dog-18cfb0a0-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-with-dog-18cfb0a0-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-with-dog-18cfb0a0.webp",
+        1156
+      ]
+    ],
+    "bytes": 138136,
+    "original_bytes": 2145854
+  },
+  "blog/how-to-find-reputable-moving-companies-fairfax-county/assets/haul-bros-woodbridge-highway.jpg": {
+    "optimized": "assets/optimized/haul-bros-woodbridge-highway-24ff15bf.webp",
+    "width": 1320,
+    "height": 1880,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-woodbridge-highway-24ff15bf-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-woodbridge-highway-24ff15bf-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-woodbridge-highway-24ff15bf.webp",
+        1320
+      ]
+    ],
+    "bytes": 73084,
+    "original_bytes": 146413
+  },
+  "blog/moving-after-buying-home-northern-virginia-2027/assets/haul-bros-floor-protection.jpg": {
+    "optimized": "assets/optimized/haul-bros-floor-protection-172b482e.webp",
+    "width": 940,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-floor-protection-172b482e-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-floor-protection-172b482e.webp",
+        940
+      ]
+    ],
+    "bytes": 100218,
+    "original_bytes": 341003
+  },
+  "blog/military-pcs-moving-quantico-fort-belvoir/assets/military-pcs-moving-quantico-fort-belvoir.png": {
+    "optimized": "assets/optimized/military-pcs-moving-quantico-fort-belvoir-5bef3d9c.webp",
+    "width": 1920,
+    "height": 1045,
+    "variants": [
+      [
+        "assets/optimized/military-pcs-moving-quantico-fort-belvoir-5bef3d9c-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/military-pcs-moving-quantico-fort-belvoir-5bef3d9c-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/military-pcs-moving-quantico-fort-belvoir-5bef3d9c.webp",
+        1920
+      ]
+    ],
+    "bytes": 163718,
+    "original_bytes": 4773627
+  },
+  "blog/moving-to-stafford-va-guide/assets/haul-bros-moving-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-moving-truck-4cf72276.webp",
+    "width": 1113,
+    "height": 1920,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-truck-4cf72276-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-truck-4cf72276-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-truck-4cf72276.webp",
+        1113
+      ]
+    ],
+    "bytes": 129974,
+    "original_bytes": 248180
+  },
+  "blog/reputable-moving-companies-stafford-county/assets/haul-bros-night-parked.jpg": {
+    "optimized": "assets/optimized/haul-bros-moving-truck-4cf72276.webp",
+    "width": 1113,
+    "height": 1920,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-truck-4cf72276-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-truck-4cf72276-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-truck-4cf72276.webp",
+        1113
+      ]
+    ],
+    "bytes": 129974,
+    "original_bytes": 248180
+  },
+  "blog/moving-to-great-falls-va-guide/assets/haul-bros-great-falls-facility.png": {
+    "optimized": "assets/optimized/haul-bros-great-falls-facility-32d07471.webp",
+    "width": 971,
+    "height": 1619,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-great-falls-facility-32d07471-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-great-falls-facility-32d07471.webp",
+        971
+      ]
+    ],
+    "bytes": 152782,
+    "original_bytes": 2158557
+  },
+  "blog/moving-to-mclean-va-guide/assets/haul-bros-packing.png": {
+    "optimized": "assets/optimized/haul-bros-packing-421706a9.webp",
+    "width": 1502,
+    "height": 1047,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-packing-421706a9-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-packing-421706a9-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-packing-421706a9.webp",
+        1502
+      ]
+    ],
+    "bytes": 102862,
+    "original_bytes": 1950697
+  },
+  "blog/moving-to-mclean-va-guide/assets/moving-to-mclean-va-guide.png": {
+    "optimized": "assets/optimized/moving-to-mclean-va-guide-eea8f4da.webp",
+    "width": 1089,
+    "height": 1444,
+    "variants": [
+      [
+        "assets/optimized/moving-to-mclean-va-guide-eea8f4da-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/moving-to-mclean-va-guide-eea8f4da.webp",
+        1089
+      ]
+    ],
+    "bytes": 106900,
+    "original_bytes": 1939428
+  },
+  "blog/top-rated-moving-company-virginia/assets/haul-bros-moving-day-smile.png": {
+    "optimized": "assets/optimized/haul-bros-moving-day-smile-fafd0c79.webp",
+    "width": 1400,
+    "height": 1123,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-day-smile-fafd0c79-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-smile-fafd0c79-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-smile-fafd0c79.webp",
+        1400
+      ]
+    ],
+    "bytes": 171050,
+    "original_bytes": 2369769
+  },
+  "blog/information-needed-for-moving-quote/assets/haul-bros-wardrobe-box-and-dog.jpg": {
+    "optimized": "assets/optimized/haul-bros-wardrobe-box-and-dog-068f47ea.webp",
+    "width": 1360,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-wardrobe-box-and-dog-068f47ea-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-wardrobe-box-and-dog-068f47ea-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-wardrobe-box-and-dog-068f47ea.webp",
+        1360
+      ]
+    ],
+    "bytes": 151226,
+    "original_bytes": 455541
+  },
+  "blog/information-needed-for-moving-quote/assets/haul-bros-boxes-apartment-move.jpg": {
+    "optimized": "assets/optimized/haul-bros-boxes-apartment-move-764ba884.webp",
+    "width": 1600,
+    "height": 1085,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-boxes-apartment-move-764ba884-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-boxes-apartment-move-764ba884-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-boxes-apartment-move-764ba884.webp",
+        1600
+      ]
+    ],
+    "bytes": 116804,
+    "original_bytes": 333567
+  },
+  "blog/townhouse-moving-northern-virginia/assets/haul-bros-cats-moving-boxes.png": {
+    "optimized": "assets/optimized/haul-bros-cats-moving-boxes-1baf5a65.webp",
+    "width": 1103,
+    "height": 1426,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-cats-moving-boxes-1baf5a65-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-cats-moving-boxes-1baf5a65.webp",
+        1103
+      ]
+    ],
+    "bytes": 222340,
+    "original_bytes": 2659769
+  },
+  "blog/reputable-moving-companies-alexandria-va/assets/haul-bros-road.jpg": {
+    "optimized": "assets/optimized/haul-bros-road-fb54189a.webp",
+    "width": 1320,
+    "height": 1608,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-road-fb54189a-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-road-fb54189a-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-road-fb54189a.webp",
+        1320
+      ]
+    ],
+    "bytes": 86312,
+    "original_bytes": 147102
+  },
+  "blog/moving-from-northern-virginia-to-new-jersey/assets/haul-bros-moving-day-smile.jpg": {
+    "optimized": "assets/optimized/haul-bros-moving-day-smile-be1f72a3.webp",
+    "width": 1600,
+    "height": 1283,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-day-smile-be1f72a3-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-smile-be1f72a3-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-smile-be1f72a3.webp",
+        1600
+      ]
+    ],
+    "bytes": 179364,
+    "original_bytes": 494178
+  },
+  "blog/moving-from-northern-virginia-to-new-jersey/assets/haul-bros-moving-day-dog.jpg": {
+    "optimized": "assets/optimized/haul-bros-moving-day-dog-253ad03c.webp",
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-moving-day-dog-253ad03c-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-dog-253ad03c-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-moving-day-dog-253ad03c.webp",
+        1200
+      ]
+    ],
+    "bytes": 174996,
+    "original_bytes": 462859
+  },
+  "Locations/Washington_DC/assets/haul-bros-crew-and-moving-trucks.jpg": {
+    "optimized": "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+    "width": 1772,
+    "height": 1132,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+        1772
+      ]
+    ],
+    "bytes": 129824,
+    "original_bytes": 394587
+  },
+  "Locations/Sterling/assets/haul-bros-sterling-va-moving-crew-trucks.jpg": {
+    "optimized": "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+    "width": 1772,
+    "height": 1132,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+        1772
+      ]
+    ],
+    "bytes": 129824,
+    "original_bytes": 394587
+  },
+  "Locations/South_Riding/assets/haul-bros-south-riding-va-moving-crew-trucks.jpg": {
+    "optimized": "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+    "width": 1772,
+    "height": 1132,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+        1772
+      ]
+    ],
+    "bytes": 129824,
+    "original_bytes": 394587
+  },
+  "Locations/Triangle/assets/haul-bros-triangle-va-moving-crew-trucks.jpg": {
+    "optimized": "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+    "width": 1772,
+    "height": 1132,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+        1772
+      ]
+    ],
+    "bytes": 129824,
+    "original_bytes": 394587
+  },
+  "Locations/Stafford/assets/haul-bros-stafford-va-moving-crew-trucks.jpg": {
+    "optimized": "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+    "width": 1772,
+    "height": 1132,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+        1772
+      ]
+    ],
+    "bytes": 129824,
+    "original_bytes": 394587
+  },
+  "Locations/Stone_Ridge/assets/haul-bros-stone-ridge-va-moving-crew-trucks.jpg": {
+    "optimized": "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+    "width": 1772,
+    "height": 1132,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+        1772
+      ]
+    ],
+    "bytes": 129824,
+    "original_bytes": 394587
+  },
+  "Locations/Occoquan/assets/haul-bros-occoquan-va-moving-crew-trucks.jpg": {
+    "optimized": "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+    "width": 1772,
+    "height": 1132,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+        1772
+      ]
+    ],
+    "bytes": 129824,
+    "original_bytes": 394587
+  },
+  "Locations/Vienna/assets/haul-bros-vienna-va-moving-crew-trucks.jpg": {
+    "optimized": "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+    "width": 1772,
+    "height": 1132,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+        1772
+      ]
+    ],
+    "bytes": 129824,
+    "original_bytes": 394587
+  },
+  "Locations/Springfield/assets/haul-bros-springfield-va-moving-crew-trucks.jpg": {
+    "optimized": "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+    "width": 1772,
+    "height": 1132,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+        1772
+      ]
+    ],
+    "bytes": 129824,
+    "original_bytes": 394587
+  },
+  "Locations/Reston/assets/haul-bros-reston-va-moving-crew-trucks.jpg": {
+    "optimized": "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+    "width": 1772,
+    "height": 1132,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+        1772
+      ]
+    ],
+    "bytes": 129824,
+    "original_bytes": 394587
+  },
+  "Locations/Tysons/assets/haul-bros-tysons-va-moving-crew-trucks.jpg": {
+    "optimized": "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+    "width": 1772,
+    "height": 1132,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-crew-and-moving-trucks-ecbbedd6.webp",
+        1772
+      ]
+    ],
+    "bytes": 129824,
+    "original_bytes": 394587
+  },
+  "Locations/Washington_DC/assets/haul-bros-apartment-moving-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+    "width": 1320,
+    "height": 985,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+        1320
+      ]
+    ],
+    "bytes": 207614,
+    "original_bytes": 511216
+  },
+  "Locations/Sterling/assets/haul-bros-sterling-va-apartment-moving-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+    "width": 1320,
+    "height": 985,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+        1320
+      ]
+    ],
+    "bytes": 207614,
+    "original_bytes": 511216
+  },
+  "Locations/South_Riding/assets/haul-bros-south-riding-va-apartment-moving-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+    "width": 1320,
+    "height": 985,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+        1320
+      ]
+    ],
+    "bytes": 207614,
+    "original_bytes": 511216
+  },
+  "Locations/Triangle/assets/haul-bros-triangle-va-apartment-moving-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+    "width": 1320,
+    "height": 985,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+        1320
+      ]
+    ],
+    "bytes": 207614,
+    "original_bytes": 511216
+  },
+  "Locations/Stafford/assets/haul-bros-stafford-va-apartment-moving-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+    "width": 1320,
+    "height": 985,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+        1320
+      ]
+    ],
+    "bytes": 207614,
+    "original_bytes": 511216
+  },
+  "Locations/Stone_Ridge/assets/haul-bros-stone-ridge-va-apartment-moving-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+    "width": 1320,
+    "height": 985,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+        1320
+      ]
+    ],
+    "bytes": 207614,
+    "original_bytes": 511216
+  },
+  "Locations/Occoquan/assets/haul-bros-occoquan-va-apartment-moving-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+    "width": 1320,
+    "height": 985,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+        1320
+      ]
+    ],
+    "bytes": 207614,
+    "original_bytes": 511216
+  },
+  "Locations/Vienna/assets/haul-bros-vienna-va-apartment-moving-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+    "width": 1320,
+    "height": 985,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+        1320
+      ]
+    ],
+    "bytes": 207614,
+    "original_bytes": 511216
+  },
+  "Locations/Springfield/assets/haul-bros-springfield-va-apartment-moving-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+    "width": 1320,
+    "height": 985,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+        1320
+      ]
+    ],
+    "bytes": 207614,
+    "original_bytes": 511216
+  },
+  "Locations/West_Springfield/assets/haul-bros-moving-truck-west-springfield-service.jpg": {
+    "optimized": "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+    "width": 1320,
+    "height": 985,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+        1320
+      ]
+    ],
+    "bytes": 207614,
+    "original_bytes": 511216
+  },
+  "Locations/Reston/assets/haul-bros-reston-va-apartment-moving-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+    "width": 1320,
+    "height": 985,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+        1320
+      ]
+    ],
+    "bytes": 207614,
+    "original_bytes": 511216
+  },
+  "Locations/Tysons/assets/haul-bros-tysons-va-apartment-moving-truck.jpg": {
+    "optimized": "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+    "width": 1320,
+    "height": 985,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+        1320
+      ]
+    ],
+    "bytes": 207614,
+    "original_bytes": 511216
+  },
+  "Locations/woodbridge-movers/assets/haul-bros-moving-truck-woodbridge-va.jpg": {
+    "optimized": "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+    "width": 1320,
+    "height": 985,
+    "variants": [
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-480.webp",
+        480
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b-960.webp",
+        960
+      ],
+      [
+        "assets/optimized/haul-bros-apartment-moving-truck-4e434c8b.webp",
+        1320
+      ]
+    ],
+    "bytes": 207614,
+    "original_bytes": 511216
+  }
+}

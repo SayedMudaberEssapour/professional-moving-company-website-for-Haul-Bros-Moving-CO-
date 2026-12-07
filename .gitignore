@@ -3,3 +3,5 @@ supabase/.branches/
 .env
 .env.local
 .env.*.local
+node_modules/
+__pycache__/

@@ -19,3 +19,21 @@ A Booking Confirmation Modal that captures all necessary client details to final
 From a design perspective, the project underwent a strategic evolution. The initial dark, moody theme was intentionally replaced with a bright, clean, and professional aesthetic using a white, light gray, and black color palette. This change was driven by a UX philosophy centered on building trust and confidence; the open, airy design feels more approachable and aligns better with a service-oriented business. The layout was built using a mobile-first philosophy, ensuring a flawless and intuitive experience on smartphones, where a majority of local service searches originate. Subtle animations, clean typography, and a logical information hierarchy were implemented to guide the user's eye and create a polished, high-end feel throughout the site.
 
 Ultimately, this project serves as a comprehensive demonstration of end-to-end front-end development. It showcases not only technical proficiency in HTML5, Tailwind CSS, and modern JavaScript but also a deep understanding of user experience design, project planning, and practical problem-solving. It is a real-world application that solves a real-world business need: turning online visitors into paying customers.
+
+## Technical SEO and asset checks
+
+The public sitemap is generated from self-canonical HTML pages. Customer profiles, auth callbacks, redirect aliases and the real 404 page stay outside it. Keep the existing Google verification tag in the homepage. GitHub Pages provides HTTPS enforcement; HTML cannot substitute for server redirects.
+
+For a normal content change, rebuild the shared CSS with `npm ci && npm run build:css`. Tailwind 3.4.17 is pinned; production pages use the generated stylesheet rather than a runtime CDN script. New utility classes in HTML/JS must be included in this build.
+
+For image or metadata changes, use an isolated Python environment with `pip install -r scripts/requirements-seo.txt`, then run:
+
+```sh
+python scripts/optimize-site-images.py
+python scripts/repair-technical-seo.py
+python scripts/build-sitemap.py
+python scripts/audit-technical-seo.py
+python scripts/validate-structured-data.py
+```
+
+The image generator retains original URLs for backward compatibility and creates deduplicated WebP files and responsive variants. Commit those generated files with the HTML. Check desktop and mobile views after changing templates. Existing location URL casing remains intentional; migrating those URLs requires a separately tested redirect plan. Do not manufacture sitemap modification dates for unchanged articles.

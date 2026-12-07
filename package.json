@@ -1,0 +1,6 @@
+{
+  "name": "haul-bros-static-site",
+  "private": true,
+  "scripts": {"build:css": "tailwindcss -c tailwind.config.cjs -i assets/tailwind-input.css -o assets/tailwind.css --minify", "check:seo": "python3 scripts/audit-technical-seo.py", "check:schema": "python3 scripts/validate-structured-data.py"},
+  "devDependencies": {"tailwindcss": "3.4.17"}
+}

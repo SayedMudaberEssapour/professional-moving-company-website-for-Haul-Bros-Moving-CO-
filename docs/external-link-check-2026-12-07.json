@@ -1,0 +1,532 @@
+[
+  {
+    "url": "https://511.vdot.virginia.gov/",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://alexandriava.gov/permits/how-to-obtain-temporary-reserved-parking",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://boundary.fcps.edu/",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://deldot.gov/Traffic/travel_advisory/",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://deldot.gov/map/",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://download.militaryonesource.mil/12038/MOS/Factsheets/USTC-PPM-MilMove-FactSheet.pdf",
+    "status": "404",
+    "note": ""
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Woodbridge,_Virginia",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://ezlocal.com/va/woodbridge/mover/0919810401",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://fl511.com/list/alerts",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://moveadvisor.com/movers/haul-bros-moving-co-llc-35892",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://portal.ct.gov/dot/travel-gateway/roads-and-highways/parkway-restrictions",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://reviews.birdeye.com/haul-bros-moving-co-llc-178071463543937",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&query_type=queryCarrierSnapshot&query_param=USDOT&query_string=4497497",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://trunk.lorea.ai/movers/haul-bros-moving-co",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://vapassengerrailauthority.org/plan-my-trip/virginia-destinations/woodbridge/",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.511pa.com/",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.alexandriava.gov/permits/how-to-obtain-temporary-reserved-parking",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.arlingtoneconomicdevelopment.com/Life-in-Arlington/Housing-Options",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.arlingtonva.us/Government/Programs/Building/Permits/Transportation-Right-of-Way/Moving-VanContainer-Permit",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.aspca.org/pet-care/general-pet-care/moving-your-pet",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.avma.org/resources-tools/pet-owners/petcare/traveling-your-pet-faq",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.bbb.org/us/va/woodbridge/profile/moving-services/haul-bros-moving-co-llc-0241-236102862",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.boston.gov/moving",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.chamberofcommerce.com/business-directory/virginia/woodbridge/mover/2034463619-haul-bros-moving-co-llc",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.dcr.virginia.gov/state-parks/leesylvania",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.dcr.virginia.gov/state-parks/mason-neck",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.dcr.virginia.gov/state-parks/widewater",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.dmv.virginia.gov/",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.dmv.virginia.gov/businesses/motor-carriers/auth-mc",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.dmv.virginia.gov/businesses/motor-carriers/faqs/intra",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.dmv.virginia.gov/businesses/motor-carriers/intrastate",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.dmv.virginia.gov/businesses/motor-carriers/intrastate/prop-nobulk",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.dmv.virginia.gov/licenses-ids/license/applying/eligibility",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.dmv.virginia.gov/moving/new-virginia",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.dof.virginia.gov/education-and-recreation/state-forests/virginia-state-forests/conway-robinson-memorial-state-forest/",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.epa.gov/hw/household-hazardous-waste-hhw",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.fairfaxcounty.gov/cableconsumer/csd/moving-companies",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.fairfaxcounty.gov/parks/parks",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.fairfaxcounty.gov/parks/riverbend",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.fairfaxcounty.gov/publicworks/recycling-trash/household-hazardous-waste",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.fairfaxcounty.gov/snow/",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.fairfaxva.gov/Government/About-the-City",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.fcps.edu/facilities-planning-future/school-boundary-adjustments",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.fmcsa.dot.gov/consumer-protection/protect-your-move/are-you-moving/liability-protection",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.fmcsa.dot.gov/consumer-protection/protect-your-move/are-you-moving/what-interstate-move",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.fmcsa.dot.gov/consumer-protection/protect-your-move/what-binding-move-estimate",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.fmcsa.dot.gov/protect-your-move",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.fmcsa.dot.gov/protect-your-move/how-to/subpartB",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.fmcsa.dot.gov/protect-your-move/how-to/subpartD",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.fmcsa.dot.gov/protect-your-move/movers-vs-brokers",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.fmcsa.dot.gov/protect-your-move/search-mover",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.fmcsa.dot.gov/protect-your-move/select-mover",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.fmcsa.dot.gov/protect-your-move/tips-for-success",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/2023-10/FMCSA_R%26R_Handbook_Web_v1.pdf",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.fredericksburgva.com/195/Residential-Housing",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.fredericksburgva.gov/209/Rail-Service",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.fredericksburgva.gov/372/Parks",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.fredericksburgva.gov/472/Temporary-No-Parking-Signs",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.heritagehunt.net/community",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.hotfrog.com/company/6d61625aced627d547aebf22ff970bc6/haul-bros-moving-co-llc/woodbridge/moving-services",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.loudoun.gov/5657/Airport-Impact-Overlay-District",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.loudoun.gov/TransitOnDemand",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.loudoun.gov/m/newsflash/Home/Detail/9195?arc=17030",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.loudoun.gov/trashserviceproviders",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.loudoun.gov/vehicle",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.manassasva.gov/Community%20Development/Housing/Manassas_HousingPlan_Web.pdf",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.mcpsva.org/",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.militaryonesource.mil/moving-pcs/plan-to-move/military-pcs-moving-faqs/",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.mylocalservices.com/Haul+Bros+Moving+Co+LLC-Woodbridge-Virginia-27432245.html",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.ncdot.gov/travel-maps/traffic-travel/511-information/Pages/default.aspx",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.nj.gov/transportation/commuter/motoristassistance/511nj.shtm",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.novaparks.com/parks/occoquan-regional-park",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.nps.gov/grfa/planyourvisit/placestogo.htm",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.nyc.gov/html/dot/html/motorist/truckrouting.shtml",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.oag.state.va.us/consumer-protection/index.php/get-help",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.omniride.com",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.omniride.com/services/new-western-express-routes/",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.phila.gov/services/cars-parking-transportation/apply-for-a-parking-permit/apply-for-a-temporary-no-parking-permit/",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.protectyourmove.gov/",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.pwcs.edu/registration/find_your_school",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.pwcs.edu/schools/",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.pwcva.gov/",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.pwcva.gov/department/library/branch-locations-hours",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.pwcva.gov/department/solid-waste-management/recycling-prince-william",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.pwcva.gov/department/solid-waste-management/trashrecycling-collection",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.quantico.marines.mil/Offices-Staff/G-4-Logistics/Distribution-Management-Office/",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.realtor.com/local/market/virginia/fairfax-county/mclean",
+    "status": "429",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.realtor.com/realestateandhomes-search/Gainesville_VA",
+    "status": "429",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.redfin.com/city/12539/VA/Manassas/housing-market",
+    "status": "429",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.redfin.com/city/23070/VA/Gainesville/housing-market",
+    "status": "429",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.scdot.org/travel/travel-road.html",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.tourstaffordva.com/attractions/",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.vdot.virginia.gov/travel-traffic/driver-safety/weather/",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.vre.org",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.vre.org/schedule/",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.vre.org/service-alerts/",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.vre.org/service/system-map/",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.vre.org/stations/",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.weather.gov/safety/winter-ww",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.wmata.com/rider-guide/stations/franc-sprngfld.cfm",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.wmata.com/rider-guide/stations/mclean.cfm",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.wmata.com/rider-guide/stations/vienna.cfm",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.workhousearts.org/visitor-information",
+    "status": "200",
+    "note": ""
+  },
+  {
+    "url": "https://www.zillow.com/home-values/18227/gainesville-va/",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.zillow.com/home-values/19172/manassas-va/",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  },
+  {
+    "url": "https://www.zillow.com/home-values/244933/mclean-va/",
+    "status": "403",
+    "note": "manual review needed for blocked/time-limited responses"
+  }
+]

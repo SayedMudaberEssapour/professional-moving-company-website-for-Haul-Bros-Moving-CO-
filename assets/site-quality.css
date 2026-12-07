@@ -1,0 +1,11 @@
+/* Shared accessibility and small-screen safeguards; retain established branding. */
+*,*::before,*::after{box-sizing:border-box}
+img,video{max-width:100%;height:auto}
+main,section,article,aside,.blog-photo-hero-copy{min-width:0}
+main p,main li,main h1,main h2,main h3{overflow-wrap:break-word}
+:focus-visible{outline:3px solid #b98621;outline-offset:3px}
+@media(max-width:767px){input,select,textarea{font-size:16px!important}table{max-width:100%}.prose-guide table{display:block;overflow-x:auto}.service-jump-links{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+/* Article-specific disclosure styles must not change shared header menus. */
+header details.resources-menu{margin:0;padding:0;border:0;border-radius:0}
+header .resources-menu>summary{font-weight:inherit}
