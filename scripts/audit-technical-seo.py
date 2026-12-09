@@ -7,6 +7,10 @@ from collections import Counter
 from bs4 import BeautifulSoup
 from PIL import Image
 import json,xml.etree.ElementTree as ET
+import argparse
+parser=argparse.ArgumentParser()
+parser.add_argument("--report",default="docs/technical-seo-audit-latest.json")
+args=parser.parse_args()
 ROOT=Path(__file__).resolve().parents[1];BASE='https://www.haulbrosmoving.com/';NS='http://www.sitemaps.org/schemas/sitemap/0.9'
 urls=[n.text for n in ET.parse(ROOT/'sitemap.xml').iter('{'+NS+'}loc')];errors=[];soups={};incoming=Counter();titles=Counter();descs=Counter();image_paths=set();report=[]
 assert len(urls)==len(set(urls))
@@ -72,5 +76,5 @@ for name in ('customer-portal/index.html','customer-portal/auth-callback.html'):
  s=soups[ROOT/name]
  if not any('noindex' in m.get('content','') for m in s.find_all('meta',attrs={'name':'robots'})):errors.append('private page must remain noindex: '+name)
 summary={'public_pages':len(urls),'unique_images_checked':len(image_paths),'orphan_pages':sum(url!=BASE and not incoming[url] for url in urls),'errors':errors,'pages':report}
-(ROOT/'docs/technical-seo-audit-2026-12-07.json').write_text(json.dumps(summary,indent=2)+'\n')
+(ROOT/args.report).write_text(json.dumps(summary,indent=2)+'\n')
 print(json.dumps({k:v for k,v in summary.items() if k!='pages'},indent=2));raise SystemExit(bool(errors))
