@@ -1,0 +1,82 @@
+{
+  "haul-bros-suburban-moving-truck": {
+    "width": 1529,
+    "height": 1028,
+    "variants": [
+      [
+        "haul-bros-suburban-moving-truck-480.webp",
+        480
+      ],
+      [
+        "haul-bros-suburban-moving-truck-960.webp",
+        960
+      ],
+      [
+        "haul-bros-suburban-moving-truck.webp",
+        1529
+      ]
+    ],
+    "alt": "Haul Bros black-and-gold moving truck parked on a residential street",
+    "caption": "Share your inventory and access details so the crew and vehicle can be reviewed for your move.",
+    "bytes": 282360
+  },
+  "haul-bros-moving-trucks-at-night": {
+    "width": 1320,
+    "height": 851,
+    "variants": [
+      [
+        "haul-bros-moving-trucks-at-night-480.webp",
+        480
+      ],
+      [
+        "haul-bros-moving-trucks-at-night-960.webp",
+        960
+      ],
+      [
+        "haul-bros-moving-trucks-at-night.webp",
+        1320
+      ]
+    ],
+    "alt": "Two Haul Bros moving trucks parked outdoors at night",
+    "caption": "Confirm the crew, truck and service scope in your written moving estimate.",
+    "bytes": 218270
+  },
+  "mover-with-protected-furniture": {
+    "width": 1200,
+    "height": 1600,
+    "variants": [
+      [
+        "mover-with-protected-furniture-480.webp",
+        480
+      ],
+      [
+        "mover-with-protected-furniture-960.webp",
+        960
+      ],
+      [
+        "mover-with-protected-furniture.webp",
+        1200
+      ]
+    ],
+    "alt": "Haul Bros mover standing beside furniture wrapped in protective blankets and plastic",
+    "caption": "Furniture protection and full-home packing are different services; confirm what your estimate includes.",
+    "bytes": 256280
+  },
+  "haul-bros-furniture-protection": {
+    "width": 940,
+    "height": 1600,
+    "variants": [
+      [
+        "haul-bros-furniture-protection-480.webp",
+        480
+      ],
+      [
+        "haul-bros-furniture-protection.webp",
+        940
+      ]
+    ],
+    "alt": "Haul Bros mover handling a blue moving blanket in a living room",
+    "caption": "Tell the estimator about furniture, access and items that need special handling.",
+    "bytes": 108846
+  }
+}
