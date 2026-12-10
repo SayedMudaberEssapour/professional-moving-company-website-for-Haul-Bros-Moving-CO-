@@ -2,6 +2,10 @@
 
 Saved locally for owner review and publication. Existing URL retained: `/blog/moving-cost-woodbridge-va/`. No duplicate article URL, deployment, push or Search Console submission was created.
 
+## Owner-requested brand focus revision
+
+The owner requested removal of the third-party source paragraph and a focus on Haul Bros. The current article now removes the entire external benchmark comparison, third-party figures and their schema citations. Its title, H1, quick answer, description, social metadata, blog-card search text and relevant headings focus on Haul Bros Moving Co LLC’s Woodbridge services and published rates. The existing prices, illustrative examples, publication date, photos, canonical URL, format and style remain intact. The schema now cites the company pricing and local-moving pages. Earlier source-verification notes below document the initial draft only and do not describe the current public copy.
+
 ## Dates and content
 
 The visible article date and BlogPosting datePublished are **November 28, 2026**, as requested. The substantive pricing review and dateModified are **December 9, 2026**. The 2027 title describes a planning guide, not a claim that 2027 market averages are already known. The previous article used a September 19 publication date; the explicit new date request takes precedence over the older implementation companion's suggestion to retain that date.
