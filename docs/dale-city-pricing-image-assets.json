@@ -1,0 +1,54 @@
+{
+  "haul-bros-fleet-team-sunset": {
+    "width": 1600,
+    "height": 902,
+    "variants": [
+      [
+        "haul-bros-fleet-team-sunset-480.webp",
+        480
+      ],
+      [
+        "haul-bros-fleet-team-sunset-960.webp",
+        960
+      ],
+      [
+        "haul-bros-fleet-team-sunset.webp",
+        1600
+      ]
+    ],
+    "alt": "Haul Bros moving team standing in front of six moving trucks at sunset",
+    "caption": "Our Woodbridge-based team serves Dale City and Prince William County."
+  },
+  "haul-bros-truck-loading-ramp": {
+    "width": 903,
+    "height": 1600,
+    "variants": [
+      [
+        "haul-bros-truck-loading-ramp-480.webp",
+        480
+      ],
+      [
+        "haul-bros-truck-loading-ramp.webp",
+        903
+      ]
+    ],
+    "alt": "Haul Bros truck with an open cargo area and ramp beside a building",
+    "caption": "Share the loading location, parking rules and walking distance before your move."
+  },
+  "haul-bros-truck-at-home": {
+    "width": 900,
+    "height": 1600,
+    "variants": [
+      [
+        "haul-bros-truck-at-home-480.webp",
+        480
+      ],
+      [
+        "haul-bros-truck-at-home.webp",
+        900
+      ]
+    ],
+    "alt": "Haul Bros moving truck parked in front of a brick house",
+    "caption": "A complete inventory and driveway details help us recommend the right crew and truck."
+  }
+}
