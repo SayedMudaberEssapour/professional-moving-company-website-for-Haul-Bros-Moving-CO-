@@ -1,0 +1,74 @@
+{
+  "haul-bros-moving-trucks-night": {
+    "width": 1320,
+    "height": 851,
+    "variants": [
+      [
+        "haul-bros-moving-trucks-night-480.webp",
+        480
+      ],
+      [
+        "haul-bros-moving-trucks-night-960.webp",
+        960
+      ],
+      [
+        "haul-bros-moving-trucks-night.webp",
+        1320
+      ]
+    ],
+    "alt": "Two Haul Bros moving trucks parked outdoors at night",
+    "caption": "Our Woodbridge-based team serves Lake Ridge and nearby Northern Virginia communities."
+  },
+  "haul-bros-truck-loading-ramp": {
+    "width": 903,
+    "height": 1600,
+    "variants": [
+      [
+        "haul-bros-truck-loading-ramp-480.webp",
+        480
+      ],
+      [
+        "haul-bros-truck-loading-ramp.webp",
+        903
+      ]
+    ],
+    "alt": "Haul Bros truck with an open cargo area and loading ramp beside a building",
+    "caption": "Share parking rules, building access and the walking distance from the truck."
+  },
+  "haul-bros-truck-brick-house": {
+    "width": 900,
+    "height": 1600,
+    "variants": [
+      [
+        "haul-bros-truck-brick-house-480.webp",
+        480
+      ],
+      [
+        "haul-bros-truck-brick-house.webp",
+        900
+      ]
+    ],
+    "alt": "Haul Bros moving truck parked in front of a brick house",
+    "caption": "A complete home inventory helps us recommend your crew and truck."
+  },
+  "haul-bros-residential-truck": {
+    "width": 1152,
+    "height": 1536,
+    "variants": [
+      [
+        "haul-bros-residential-truck-480.webp",
+        480
+      ],
+      [
+        "haul-bros-residential-truck-960.webp",
+        960
+      ],
+      [
+        "haul-bros-residential-truck.webp",
+        1152
+      ]
+    ],
+    "alt": "Haul Bros moving truck parked on a residential street in front of a two-story home",
+    "caption": "Confirm driveway access and any additional stops before moving day."
+  }
+}
