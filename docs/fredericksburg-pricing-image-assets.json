@@ -1,0 +1,82 @@
+{
+  "haul-bros-fleet-team-sunset": {
+    "width": 1600,
+    "height": 902,
+    "variants": [
+      [
+        "haul-bros-fleet-team-sunset-480.webp",
+        480
+      ],
+      [
+        "haul-bros-fleet-team-sunset-960.webp",
+        960
+      ],
+      [
+        "haul-bros-fleet-team-sunset.webp",
+        1600
+      ]
+    ],
+    "alt": "Haul Bros moving team standing in front of six moving trucks at sunset",
+    "caption": "Our Woodbridge-based team serves Fredericksburg and surrounding communities."
+  },
+  "haul-bros-packed-apartment-boxes": {
+    "width": 1600,
+    "height": 977,
+    "variants": [
+      [
+        "haul-bros-packed-apartment-boxes-480.webp",
+        480
+      ],
+      [
+        "haul-bros-packed-apartment-boxes-960.webp",
+        960
+      ],
+      [
+        "haul-bros-packed-apartment-boxes.webp",
+        1600
+      ]
+    ],
+    "alt": "Haul Bros boxes stacked in a bright apartment",
+    "caption": "Include packed boxes and furniture in your moving inventory."
+  },
+  "haul-bros-apartment-packing": {
+    "width": 1089,
+    "height": 1444,
+    "variants": [
+      [
+        "haul-bros-apartment-packing-480.webp",
+        480
+      ],
+      [
+        "haul-bros-apartment-packing-960.webp",
+        960
+      ],
+      [
+        "haul-bros-apartment-packing.webp",
+        1089
+      ]
+    ],
+    "alt": "Large Haul Bros moving boxes in an apartment dining area",
+    "caption": "Confirm packing labor and materials in your written estimate."
+  },
+  "haul-bros-storage-boxes": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      [
+        "haul-bros-storage-boxes-480.webp",
+        480
+      ],
+      [
+        "haul-bros-storage-boxes-960.webp",
+        960
+      ],
+      [
+        "haul-bros-storage-boxes.webp",
+        1254
+      ]
+    ],
+    "alt": "Stacked Haul Bros moving boxes in a storage room",
+    "caption": "Share storage-unit dimensions, access instructions and any additional stops."
+  }
+}
