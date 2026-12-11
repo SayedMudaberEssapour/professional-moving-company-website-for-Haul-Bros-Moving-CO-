@@ -211,3 +211,7 @@ for url in sorted(changed):
 ET.indent(tree,space='  ');tree.write(R/'sitemap.xml',encoding='UTF-8',xml_declaration=True)
 (R/'docs/priority-city-cluster-status.json').write_text(json.dumps({'reviewed':DATE,'clusters':rows,'new_guides':len(newfiles),'changed_urls':sorted(changed)},indent=2)+'\n')
 print(json.dumps({'clusters':len(rows),'new_guides_including_case':len(newfiles),'changed_urls':len(changed),'new_service':'Montclair','case_studies':1},indent=2))
+
+# Preserve subsequently supplied case-study records when rebuilding city clusters.
+import subprocess,sys
+subprocess.run([sys.executable,str(R/'scripts/update-moving-case-studies.py')],check=True)

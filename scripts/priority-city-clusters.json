@@ -20,7 +20,7 @@
     "create_service": false,
     "create_cost": false,
     "create_relocation": true,
-    "case_study_status": "one owner-supplied completed move",
+    "case_study_status": "owner-supplied completed move with crew and truck details",
     "case_studies": [
       "/case-studies/stafford-to-dale-city-house-move/"
     ]
@@ -82,7 +82,7 @@
     "create_service": false,
     "create_cost": false,
     "create_relocation": false,
-    "case_study_status": "one owner-supplied completed move",
+    "case_study_status": "owner-supplied completed move with crew and truck details",
     "case_studies": [
       "/case-studies/stafford-to-dale-city-house-move/"
     ]
@@ -120,8 +120,10 @@
     "create_service": false,
     "create_cost": true,
     "create_relocation": false,
-    "case_study_status": "awaiting verified completed-move records",
-    "case_studies": []
+    "case_study_status": "owner-supplied completed move with crew and truck details",
+    "case_studies": [
+      "/case-studies/arlington-to-springfield-storage-move/"
+    ]
   },
   {
     "city": "Fredericksburg",
@@ -156,8 +158,10 @@
     "create_service": false,
     "create_cost": false,
     "create_relocation": false,
-    "case_study_status": "awaiting verified completed-move records",
-    "case_studies": []
+    "case_study_status": "owner-supplied completed move with crew and truck details",
+    "case_studies": [
+      "/case-studies/arlington-to-springfield-storage-move/"
+    ]
   },
   {
     "city": "Fairfax",

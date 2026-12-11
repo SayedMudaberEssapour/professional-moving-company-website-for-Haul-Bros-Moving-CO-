@@ -1763,11 +1763,28 @@
       ]
     },
     {
+      "file": "case-studies/arlington-to-springfield-storage-move/index.html",
+      "url": "https://www.haulbrosmoving.com/case-studies/arlington-to-springfield-storage-move/",
+      "types": [
+        "WebPage",
+        "Article",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "file": "case-studies/index.html",
+      "url": "https://www.haulbrosmoving.com/case-studies/",
+      "types": [
+        "WebPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
       "file": "case-studies/stafford-to-dale-city-house-move/index.html",
       "url": "https://www.haulbrosmoving.com/case-studies/stafford-to-dale-city-house-move/",
       "types": [
         "WebPage",
-        "BlogPosting",
+        "Article",
         "BreadcrumbList"
       ]
     },
