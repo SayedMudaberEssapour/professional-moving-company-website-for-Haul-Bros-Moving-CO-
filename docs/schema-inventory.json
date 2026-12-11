@@ -406,6 +406,15 @@
       ]
     },
     {
+      "file": "Locations/Montclair/index.html",
+      "url": "https://www.haulbrosmoving.com/Locations/Montclair/",
+      "types": [
+        "WebPage",
+        "Service",
+        "BreadcrumbList"
+      ]
+    },
+    {
       "file": "Locations/Mount_Vernon/index.html",
       "url": "https://www.haulbrosmoving.com/Locations/Mount_Vernon/",
       "types": [
@@ -1160,6 +1169,15 @@
       ]
     },
     {
+      "file": "blog/moving-cost-ashburn-va/index.html",
+      "url": "https://www.haulbrosmoving.com/blog/moving-cost-ashburn-va/",
+      "types": [
+        "WebPage",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
       "file": "blog/moving-cost-dale-city-va/index.html",
       "url": "https://www.haulbrosmoving.com/blog/moving-cost-dale-city-va/",
       "types": [
@@ -1178,6 +1196,15 @@
       ]
     },
     {
+      "file": "blog/moving-cost-fairfax-va/index.html",
+      "url": "https://www.haulbrosmoving.com/blog/moving-cost-fairfax-va/",
+      "types": [
+        "WebPage",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
       "file": "blog/moving-cost-lake-ridge-va/index.html",
       "url": "https://www.haulbrosmoving.com/blog/moving-cost-lake-ridge-va/",
       "types": [
@@ -1189,6 +1216,42 @@
     {
       "file": "blog/moving-cost-manassas-va/index.html",
       "url": "https://www.haulbrosmoving.com/blog/moving-cost-manassas-va/",
+      "types": [
+        "WebPage",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "file": "blog/moving-cost-montclair-va/index.html",
+      "url": "https://www.haulbrosmoving.com/blog/moving-cost-montclair-va/",
+      "types": [
+        "WebPage",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "file": "blog/moving-cost-occoquan-va/index.html",
+      "url": "https://www.haulbrosmoving.com/blog/moving-cost-occoquan-va/",
+      "types": [
+        "WebPage",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "file": "blog/moving-cost-reston-va/index.html",
+      "url": "https://www.haulbrosmoving.com/blog/moving-cost-reston-va/",
+      "types": [
+        "WebPage",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "file": "blog/moving-cost-springfield-va/index.html",
+      "url": "https://www.haulbrosmoving.com/blog/moving-cost-springfield-va/",
       "types": [
         "WebPage",
         "BlogPosting",
@@ -1250,6 +1313,15 @@
       ]
     },
     {
+      "file": "blog/moving-to-alexandria-va-planning-guide/index.html",
+      "url": "https://www.haulbrosmoving.com/blog/moving-to-alexandria-va-planning-guide/",
+      "types": [
+        "WebPage",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
       "file": "blog/moving-to-arlington-va-2027/index.html",
       "url": "https://www.haulbrosmoving.com/blog/moving-to-arlington-va-2027/",
       "types": [
@@ -1259,8 +1331,44 @@
       ]
     },
     {
+      "file": "blog/moving-to-ashburn-va-planning-guide/index.html",
+      "url": "https://www.haulbrosmoving.com/blog/moving-to-ashburn-va-planning-guide/",
+      "types": [
+        "WebPage",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
       "file": "blog/moving-to-burke-va-guide/index.html",
       "url": "https://www.haulbrosmoving.com/blog/moving-to-burke-va-guide/",
+      "types": [
+        "WebPage",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "file": "blog/moving-to-dale-city-va-planning-guide/index.html",
+      "url": "https://www.haulbrosmoving.com/blog/moving-to-dale-city-va-planning-guide/",
+      "types": [
+        "WebPage",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "file": "blog/moving-to-dumfries-va-planning-guide/index.html",
+      "url": "https://www.haulbrosmoving.com/blog/moving-to-dumfries-va-planning-guide/",
+      "types": [
+        "WebPage",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "file": "blog/moving-to-fairfax-va-planning-guide/index.html",
+      "url": "https://www.haulbrosmoving.com/blog/moving-to-fairfax-va-planning-guide/",
       "types": [
         "WebPage",
         "BlogPosting",
@@ -1304,6 +1412,15 @@
       ]
     },
     {
+      "file": "blog/moving-to-lake-ridge-va-planning-guide/index.html",
+      "url": "https://www.haulbrosmoving.com/blog/moving-to-lake-ridge-va-planning-guide/",
+      "types": [
+        "WebPage",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
       "file": "blog/moving-to-lorton-va-guide/index.html",
       "url": "https://www.haulbrosmoving.com/blog/moving-to-lorton-va-guide/",
       "types": [
@@ -1333,6 +1450,33 @@
     {
       "file": "blog/moving-to-mclean-va-guide/index.html",
       "url": "https://www.haulbrosmoving.com/blog/moving-to-mclean-va-guide/",
+      "types": [
+        "WebPage",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "file": "blog/moving-to-montclair-va-planning-guide/index.html",
+      "url": "https://www.haulbrosmoving.com/blog/moving-to-montclair-va-planning-guide/",
+      "types": [
+        "WebPage",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "file": "blog/moving-to-occoquan-va-planning-guide/index.html",
+      "url": "https://www.haulbrosmoving.com/blog/moving-to-occoquan-va-planning-guide/",
+      "types": [
+        "WebPage",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "file": "blog/moving-to-reston-va-planning-guide/index.html",
+      "url": "https://www.haulbrosmoving.com/blog/moving-to-reston-va-planning-guide/",
       "types": [
         "WebPage",
         "BlogPosting",
@@ -1619,6 +1763,15 @@
       ]
     },
     {
+      "file": "case-studies/stafford-to-dale-city-house-move/index.html",
+      "url": "https://www.haulbrosmoving.com/case-studies/stafford-to-dale-city-house-move/",
+      "types": [
+        "WebPage",
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
       "file": "claims/index.html",
       "url": "https://www.haulbrosmoving.com/claims/",
       "types": [
@@ -1821,6 +1974,14 @@
       "types": [
         "WebPage",
         "Service",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "file": "moving-guides/index.html",
+      "url": "https://www.haulbrosmoving.com/moving-guides/",
+      "types": [
+        "WebPage",
         "BreadcrumbList"
       ]
     },
