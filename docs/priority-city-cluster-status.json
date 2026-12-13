@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-13",
   "clusters": [
     {
       "city": "Woodbridge",
@@ -10,8 +10,10 @@
       "create_service": false,
       "create_cost": false,
       "create_relocation": false,
-      "case_study_status": "awaiting verified completed-move records",
-      "case_studies": []
+      "case_study_status": "owner-supplied completed move with crew and truck details",
+      "case_studies": [
+        "/case-studies/woodbridge-to-fairfax-4-bedroom-move/"
+      ]
     },
     {
       "city": "Dale City",
@@ -174,8 +176,10 @@
       "create_service": false,
       "create_cost": true,
       "create_relocation": true,
-      "case_study_status": "awaiting verified completed-move records",
-      "case_studies": []
+      "case_study_status": "owner-supplied completed move with crew and truck details",
+      "case_studies": [
+        "/case-studies/woodbridge-to-fairfax-4-bedroom-move/"
+      ]
     },
     {
       "city": "Reston",
@@ -271,6 +275,6 @@
     "/case-studies/stafford-to-dale-city-house-move/",
     "/moving-guides/"
   ],
-  "case_studies": 2,
-  "case_study_cities": 4
+  "case_studies": 3,
+  "case_study_cities": 6
 }

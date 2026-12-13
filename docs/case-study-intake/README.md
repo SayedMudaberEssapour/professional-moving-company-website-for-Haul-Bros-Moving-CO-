@@ -1,9 +1,9 @@
 # Remaining real local case studies
 
-Two owner-supplied projects now support four markets: the Stafford-to-Dale City five-bedroom move and the Arlington-to-Springfield 20×30 storage move.
+Three owner-supplied projects now cover six priority markets: Stafford → Dale City, Arlington → Springfield, and Woodbridge → Fairfax.
 
-Real local records are still needed for Woodbridge, Lake Ridge, Dumfries, Montclair, Occoquan, Manassas, Lorton, Fredericksburg, Alexandria, Fairfax, Reston, Ashburn and Vienna (13 markets).
+Real local records are still needed for Lake Ridge, Dumfries, Montclair, Occoquan, Manassas, Lorton, Fredericksburg, Alexandria, Reston, Ashburn and Vienna (11 markets).
 
-For each project supply origin and destination community, home or storage type, crew and equipment, services, the actual logistical challenge and response, and factual outcome. Include date, hours or invoice only if documented and approved. Omit customer names and exact home addresses. Actual project photos and review links can be added when available and approved for publication.
+Provide only approved project details: origin/destination community, property or storage type, crew and equipment, actual services, logistical challenge and response, and factual outcome. Add date, hours or price only if supplied and approved. Omit customer names and exact addresses. Actual project photos and direct review links can be added when available.
 
-The December 11 owner update confirms five movers/two trucks for the house move, its project-specific $795/$295 package and five-star Google feedback paraphrase. The storage move used four movers/two trucks; its actual pricing was not provided. Neither project has a supplied move date, total duration or final invoice. No original job photos or direct review link were supplied. General company imagery is labeled illustrative, and no review/rating schema is emitted.
+The December 13 Woodbridge-to-Fairfax record supplies a 10-hour four-bedroom full-service move with four movers, one 26-foot truck, $2,687 moving service and $405 materials, totaling $3,092. Feedback is paraphrased from owner notes; no numeric rating was supplied for this project. The earlier two case records retain their own facts. No move dates, original project photos or direct review links have been provided. Publication dates are separate from job dates; general fleet imagery is labeled illustrative and no review/rating schema is emitted.

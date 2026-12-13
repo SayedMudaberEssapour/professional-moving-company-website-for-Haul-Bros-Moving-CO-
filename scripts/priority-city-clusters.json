@@ -8,8 +8,10 @@
     "create_service": false,
     "create_cost": false,
     "create_relocation": false,
-    "case_study_status": "awaiting verified completed-move records",
-    "case_studies": []
+    "case_study_status": "owner-supplied completed move with crew and truck details",
+    "case_studies": [
+      "/case-studies/woodbridge-to-fairfax-4-bedroom-move/"
+    ]
   },
   {
     "city": "Dale City",
@@ -172,8 +174,10 @@
     "create_service": false,
     "create_cost": true,
     "create_relocation": true,
-    "case_study_status": "awaiting verified completed-move records",
-    "case_studies": []
+    "case_study_status": "owner-supplied completed move with crew and truck details",
+    "case_studies": [
+      "/case-studies/woodbridge-to-fairfax-4-bedroom-move/"
+    ]
   },
   {
     "city": "Reston",
