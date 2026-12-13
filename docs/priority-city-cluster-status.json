@@ -100,8 +100,10 @@
       "create_service": false,
       "create_cost": false,
       "create_relocation": false,
-      "case_study_status": "awaiting verified completed-move records",
-      "case_studies": []
+      "case_study_status": "owner-supplied completed move with crew and truck details",
+      "case_studies": [
+        "/case-studies/manassas-va-to-ocean-city-md-move/"
+      ]
     },
     {
       "city": "Lorton",
@@ -275,6 +277,6 @@
     "/case-studies/stafford-to-dale-city-house-move/",
     "/moving-guides/"
   ],
-  "case_studies": 3,
-  "case_study_cities": 6
+  "case_studies": 4,
+  "case_study_cities": 7
 }
