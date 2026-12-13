@@ -1,6 +1,6 @@
 {
   "source": "Owner-supplied project descriptions in this chat on December 11 and December 13, 2026",
-  "project_dates": "November 2026 supplied for Manassas to Ocean City; dates not supplied for other projects",
+  "project_dates": "November 2026 supplied for Manassas to Ocean City; December 2026 supplied for Stafford to Alexandria; dates not supplied for other projects",
   "original_project_photos": "not supplied",
   "direct_review_link": "not supplied",
   "review_markup": false,
@@ -394,6 +394,88 @@
         ]
       ],
       "url": "/case-studies/manassas-va-to-ocean-city-md-move/"
+    },
+    {
+      "slug": "stafford-to-alexandria-apartment-move",
+      "cities": [
+        "Stafford",
+        "Alexandria"
+      ],
+      "published": "2026-12-13",
+      "project_month": "2026-12",
+      "headline": "Stafford to Alexandria Apartment Move With Elevators at Both Buildings",
+      "title": "Stafford to Alexandria Apartment Move | Haul Bros",
+      "description": "See how Haul Bros moved a one-bedroom apartment from Stafford to Alexandria with two movers and elevators at both buildings.",
+      "short": "Stafford to Alexandria: one-bedroom apartment with elevators",
+      "summary": "In December 2026, Haul Bros Moving Co LLC completed a one-bedroom apartment move from Stafford to Alexandria, Virginia. Both buildings had elevator access, and a two-person crew handled the move.",
+      "details": [
+        [
+          "Pickup",
+          "Stafford, VA"
+        ],
+        [
+          "Delivery",
+          "Alexandria, VA"
+        ],
+        [
+          "Project month",
+          "December 2026"
+        ],
+        [
+          "Home size",
+          "One-bedroom apartment"
+        ],
+        [
+          "Crew",
+          "Two movers"
+        ],
+        [
+          "Building access",
+          "Elevators at both locations"
+        ]
+      ],
+      "sections": [
+        [
+          "What should you check before moving out of an apartment?",
+          [
+            "Check with both buildings about elevator reservations and truck parking before booking your movers. An elevator can make a move easier, but the crew still needs to know how far they’ll carry furniture from the truck, how much time the building allows for loading, and whether it requires a certificate of insurance.",
+            "For this Stafford-to-Alexandria move, elevator access at both ends was known ahead of time. If you’re planning a similar move, share your floor numbers, elevator windows, and loading instructions when you request an estimate. Also flag large items such as sectionals, bed frames, or oversized dressers so the crew can account for tight turns and doorways."
+          ]
+        ],
+        [
+          "Are two movers enough for a one-bedroom apartment?",
+          [
+            "Two movers handled this one-bedroom move. The right crew size for another apartment depends on the amount of furniture, the distance between the truck and the unit, and any building time limits. For a written estimate, share your inventory and building access details with Haul Bros before move day."
+          ]
+        ],
+        [
+          "Planning an apartment move in Northern Virginia?",
+          [
+            "Call <a href=\"tel:+15718991919\">571-899-1919</a> or <a href=\"#blog-quote\">request a written estimate</a>. Share your inventory, elevator access windows, parking instructions, and any building requirements so we can plan the crew for your move."
+          ]
+        ]
+      ],
+      "faq": [
+        [
+          "Can movers handle an apartment move with elevators at both buildings?",
+          "Yes. This Stafford-to-Alexandria one-bedroom move used two movers and had elevator access at both buildings. Confirm each building’s elevator reservations, loading instructions and parking arrangements before your move."
+        ],
+        [
+          "What access information should I share before an apartment move?",
+          "Share floor numbers, elevator windows, truck parking, the distance from the truck to your unit, and any certificate of insurance requirements. Tell us about oversized furniture and tight doorways."
+        ],
+        [
+          "How can I get an estimate for a similar apartment move?",
+          "Request a written estimate from Haul Bros with your inventory, pickup and delivery addresses, elevator windows and parking details. Crew size and cost depend on your own moving requirements."
+        ]
+      ],
+      "related_links": [
+        [
+          "/apartment-movers/",
+          "apartment moving services"
+        ]
+      ],
+      "url": "/case-studies/stafford-to-alexandria-apartment-move/"
     }
   ]
 }
