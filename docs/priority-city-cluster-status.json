@@ -12,7 +12,8 @@
       "create_relocation": false,
       "case_study_status": "owner-supplied completed move with crew and truck details",
       "case_studies": [
-        "/case-studies/woodbridge-to-fairfax-4-bedroom-move/"
+        "/case-studies/woodbridge-to-fairfax-4-bedroom-move/",
+        "/case-studies/woodbridge-to-culpeper-apartment-packing-move/"
       ]
     },
     {
@@ -282,6 +283,6 @@
     "/case-studies/stafford-to-dale-city-house-move/",
     "/moving-guides/"
   ],
-  "case_studies": 6,
+  "case_studies": 7,
   "case_study_cities": 9
 }
