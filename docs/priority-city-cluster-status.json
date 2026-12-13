@@ -115,8 +115,10 @@
       "create_service": false,
       "create_cost": false,
       "create_relocation": false,
-      "case_study_status": "awaiting verified completed-move records",
-      "case_studies": []
+      "case_study_status": "owner-supplied completed move with crew and truck details",
+      "case_studies": [
+        "/case-studies/lorton-to-tysons-corner-warehouse-move/"
+      ]
     },
     {
       "city": "Springfield",
@@ -280,6 +282,6 @@
     "/case-studies/stafford-to-dale-city-house-move/",
     "/moving-guides/"
   ],
-  "case_studies": 5,
-  "case_study_cities": 8
+  "case_studies": 6,
+  "case_study_cities": 9
 }
