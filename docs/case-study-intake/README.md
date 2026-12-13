@@ -1,6 +1,6 @@
 # Remaining real local case studies
 
-Seven owner-supplied projects now cover nine priority markets: Stafford → Dale City, Arlington → Springfield, Woodbridge → Fairfax, Manassas → Ocean City, Maryland, Stafford → Alexandria, Lorton → Tysons Corner, and Woodbridge → Culpeper.
+Eight owner-supplied projects include seven with confirmed city routes covering nine priority markets: Stafford → Dale City, Arlington → Springfield, Woodbridge → Fairfax, Manassas → Ocean City, Maryland, Stafford → Alexandria, Lorton → Tysons Corner, and Woodbridge → Culpeper.
 
 Real local records are still needed for Lake Ridge, Dumfries, Montclair, Occoquan, Fredericksburg, Reston, Ashburn and Vienna (8 markets).
 
@@ -11,3 +11,5 @@ The December 13 Woodbridge-to-Fairfax record supplies a 10-hour four-bedroom ful
 The Lorton-to-Tysons-Corner warehouse record describes a flooring business relocation with six movers and two 26-foot trucks, covering loading, transportation and unloading. No project date, duration, price or original job photo was supplied. The referenced warehouse social graphic was not attached locally; the existing company fleet image remains illustrative.
 
 The Woodbridge-to-Culpeper record describes a two-bedroom apartment move with packing, loading, transportation and unloading. Pickup access included an elevator and long hallway. Packing used approximately 20 medium boxes, paper and tape; this is not a whole-home box-count guarantee. Customer identity and exact addresses are omitted. No crew count, truck size, job date, duration, final price or original project photo was supplied.
+
+The storage-unit-and-apartment-to-condo record has Northern Virginia regional context only; individual cities are unconfirmed and it is not assigned to city clusters. It combines a 10 × 25-foot drive-up unit and one-bedroom rental into a two-level condo delivery with garage staging. The $150 is this job’s second-truck charge, not the full invoice or a general rate. Crew size, truck dimensions, project date, duration and original project photos were not supplied.
