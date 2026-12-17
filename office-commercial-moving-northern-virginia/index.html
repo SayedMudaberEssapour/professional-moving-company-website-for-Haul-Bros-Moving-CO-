@@ -121,6 +121,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="/assets/site-quality.css?v=20261207">
+<link rel="stylesheet" href="/assets/deposit-navigation.css">
 </head>
 <body class="bg-white text-slate-900 antialiased selection:bg-zinc-700 selection:text-white">
 <div class="bg-zinc-800 text-zinc-300 text-xs py-2 px-3 sm:px-4 text-center font-semibold tracking-wide flex flex-wrap sm:flex-nowrap items-center justify-center gap-x-2 gap-y-1 border-b border-zinc-700 leading-relaxed">
@@ -228,6 +229,7 @@
                     <i data-lucide="phone" class="w-4 h-4 text-zinc-300"></i> 571-899-1919
                 </a>
                 <a href="/office-commercial-moving-northern-virginia/#blog-quote" class="hidden sm:inline-flex bg-black text-white px-4 lg:px-6 py-3 rounded-full font-bold text-sm shadow-xl hover:bg-zinc-900 transition border border-zinc-800 whitespace-nowrap">Get a Free Quote</a>
+                <a href="/pay-deposit/" class="deposit-nav desktop">Pay Deposit</a>
                 <button type="button" id="hb-mobile-menu-button" class="lg:hidden w-11 h-11 inline-flex items-center justify-center rounded-xl text-white bg-zinc-700/60 border border-zinc-600 hover:bg-zinc-700 transition" aria-label="Open navigation menu" aria-controls="hb-mobile-menu" aria-expanded="false">
                     <i data-lucide="menu" id="hb-mobile-menu-open-icon" class="w-5 h-5"></i>
                     <i data-lucide="x" id="hb-mobile-menu-close-icon" class="w-5 h-5 hidden"></i>
@@ -256,6 +258,7 @@
         </nav>
 
         <nav id="hb-mobile-menu" class="hidden lg:hidden border-t border-zinc-600 bg-[#5A5E63] shadow-xl" aria-label="Mobile navigation">
+            <div class="deposit-mobile-slot"><a href="/pay-deposit/" class="deposit-nav">Pay Deposit</a></div>
             <div class="container mx-auto px-4 sm:px-6 py-4">
                 <ul class="font-semibold text-sm text-white divide-y divide-zinc-600/70">
                     <li><a href="/" class="mobile-nav-link block py-3 hover:text-zinc-300 transition">Home</a></li>
@@ -617,7 +620,8 @@
                 <a href="https://www.pinterest.com/Haulbrosmoving/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-5 py-3 rounded-xl border border-zinc-600 text-sm font-semibold text-white hover:bg-zinc-800 transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4" aria-label="Haul Bros on Pinterest (opens in a new tab)">Pinterest</a>
             </div>
         </section>
-    </footer>
+      <p class="deposit-footer-slot"><a href="/pay-deposit/" class="deposit-footer-link">Pay Deposit</a></p>
+</footer>
   <script>lucide.createIcons();const b=document.getElementById('menu-button'),m=document.getElementById('mobile-menu');b?.addEventListener('click',()=>{const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));m.classList.toggle('hidden',o)});</script>
 <script src="../assets/persistent-header.js" defer></script>
 <script src="/assets/customer-portal-config.js" defer></script><script src="/assets/customer-portal-api.js" defer></script><script src="/assets/quote-profile.js" defer></script></body>
